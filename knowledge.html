@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#153e75">
+  <title>DPI、紙張尺寸與相片沖印圖解知識庫｜紙尺 PaperScale</title>
+  <meta name="description" content="300 DPI 是什麼？A4 是幾 px？用圖解看懂 DPI 與像素換算、A 系列與台灣開數、手機照片沖印裁切，以及超商列印與印刷廠送件的實用指南。">
+  <link rel="canonical" href="https://paperscale.example/knowledge.html">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="紙尺 PaperScale">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="DPI、紙張尺寸與相片沖印圖解知識庫｜紙尺 PaperScale">
+  <meta property="og:description" content="300 DPI 是什麼？A4 是幾 px？用圖解看懂紙張、相片與列印送件。">
+  <meta property="og:url" content="https://paperscale.example/knowledge.html">
+  <meta property="og:image" content="https://paperscale.example/src/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="紙尺 PaperScale：A3 紙張切成 A4 到 A8 的尺寸示意">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DPI、紙張尺寸與相片沖印圖解知識庫｜紙尺 PaperScale">
+  <meta name="twitter:description" content="300 DPI 是什麼？A4 是幾 px？用圖解看懂紙張、相片與列印送件。">
+  <meta name="twitter:image" content="https://paperscale.example/src/assets/og-image.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://paperscale.example/knowledge.html#webpage",
+        "url": "https://paperscale.example/knowledge.html",
+        "name": "DPI、紙張尺寸與相片沖印圖解知識庫",
+        "inLanguage": "zh-Hant",
+        "isPartOf": { "@id": "https://paperscale.example/#website" },
+        "image": "https://paperscale.example/src/assets/og-image.png",
+        "breadcrumb": { "@id": "https://paperscale.example/knowledge.html#breadcrumb" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://paperscale.example/knowledge.html#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "紙尺 PaperScale", "item": "https://paperscale.example/" },
+          { "@type": "ListItem", "position": 2, "name": "圖解知識庫", "item": "https://paperscale.example/knowledge.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://paperscale.example/knowledge.html#faq",
+        "inLanguage": "zh-Hant",
+        "mainEntity": [
+          { "@type": "Question", "name": "A4 和 Letter 能互換嗎？", "acceptedAnswer": { "@type": "Answer", "text": "A4 較窄、較高。列印時請選對紙張規格，並在預覽確認版面與頁邊距。" } },
+          { "@type": "Question", "name": "A4 不折疊要用什麼信封？", "acceptedAnswer": { "@type": "Answer", "text": "一般可用 C4 信封。若文件較厚，請再確認信封的內部尺寸和容量。" } },
+          { "@type": "Question", "name": "把照片設成 300 DPI 就會更清楚嗎？", "acceptedAnswer": { "@type": "Answer", "text": "只修改 DPI 標記不會增加原始細節。請用原圖的實際像素和預計印刷尺寸判斷。" } },
+          { "@type": "Question", "name": "為什麼實體尺寸模式需要校準？", "acceptedAnswer": { "@type": "Answer", "text": "解析度不足以決定螢幕上的實際長度。用信用卡長邊（85.6 mm）或 A4 短邊（210 mm）比對校準線。更換螢幕或縮放後再確認一次。" } },
+          { "@type": "Question", "name": "拿到的紙和網站數字有差，該以哪個為準？", "acceptedAnswer": { "@type": "Answer", "text": "購買或送印時，以供應商提供的成品尺寸為準。需要出血時，另外確認四邊要預留多少。" } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="src/assets/paperscale-logo.svg">
+  <link rel="stylesheet" href="src/css/styles.css">
+  <link rel="stylesheet" href="src/css/knowledge.css">
+  <script src="src/js/theme.js"></script>
+</head>
+<body>
+  <header class="guide-header">
+    <a class="brand" href="index.html"><img class="brand-mark" src="src/assets/paperscale-logo.svg" width="36" height="36" alt=""><b>PaperScale</b></a>
+    <div class="guide-header-actions">
+      <button type="button" class="quiet theme-toggle" data-theme-toggle aria-label="切換主題"></button>
+      <label class="language"><span class="sr-only" data-i18n="language">語言</span>
+        <select id="guideLanguage">
+          <option value="zh-Hant">繁體中文</option><option value="en">English</option>
+          <option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option>
+          <option value="th">ภาษาไทย</option><option value="ja">日本語</option>
+          <option value="ko">한국어</option><option value="zh-Hans">简体中文</option>
+        </select>
+      </label>
+      <a class="guide-back" href="index.html" id="backToTool">返回尺寸工具</a>
+    </div>
+  </header>
+  <main class="guide">
+    <h1 data-i18n="knowledge">圖解知識庫</h1>
+    <nav class="guide-nav" id="guideNav"></nav>
+    <div id="dpi" class="guide-topic">
+    <section class="dpi-lab" aria-labelledby="dpiLabTitle">
+      <h2 id="dpiLabTitle" data-dpi-text="lab">同一張圖，可以印多大？</h2>
+      <p data-dpi-text="reverseFormula">已經有照片？把像素寬、高各除以 300，得到維持 300 PPI 時可印到的英吋尺寸。想換成公分，再各乘以 2.54。</p>
+      <div class="dpi-fields">
+        <label><span data-dpi-text="width">圖片寬度（px）</span><input type="number" id="guidePixelWidth" min="1" step="1" required value="800"></label>
+        <label><span data-dpi-text="height">圖片高度（px）</span><input type="number" id="guidePixelHeight" min="1" step="1" required value="600"></label>
+        <label><span data-dpi-text="printWidth">你想印多寬（cm）</span><input type="number" id="guidePrintWidth" min="0.1" step="0.1" required value="10"></label>
+      </div>
+      <div class="dpi-results" aria-live="polite">
+        <div><span>72 PPI</span><strong id="size72">28.22 × 21.17 cm</strong></div>
+        <div><span>300 PPI</span><strong id="size300">6.77 × 5.08 cm</strong></div>
+        <div><span data-dpi-text="effective">指定寬度的有效解析度</span><strong id="effectivePpi">203.2 PPI</strong></div>
+      </div>
+      <p class="dpi-note" data-dpi-text="labNote">例如 800 × 600 px 的圖，維持 300 PPI 時約可印 6.77 × 5.08 cm。同一張圖印得更小，像素會排得更密；印得更大，有效 PPI 就會下降，近看可能較模糊。以上假設保留整張照片、等比例輸出。</p>
+    </section>
+    <section aria-labelledby="dpiMeaning">
+      <h2 id="dpiMeaning" data-dpi-text="title">印刷廠說「要 300 DPI」，是什麼意思？</h2>
+      <p data-dpi-text="answer">先確定要印多寬、多高。把成品的寬和高各換成英吋，再各乘以 300，就知道原圖至少要有多少像素。只把 800 × 600 px 的檔案標成 300 DPI，像素仍然只有 800 × 600。</p>
+      <p data-dpi-text="terms">PPI 是影像每英吋有多少像素，DPI 是印表設備每英吋能印多少點。印刷廠說圖片「要 300 DPI」，通常是要求圖片放進版面後，成品尺寸下有約 300 PPI。</p>
+      <details class="dpi-terminology" open>
+        <summary data-dpi-text="labelQuestion">為什麼店家和軟體常寫 DPI？</summary>
+        <p data-dpi-text="labelAnswer">「DPI」在送印溝通和一些軟體介面裡，也常被拿來稱呼圖片的印刷解析度。要看欄位在設定什麼：如果是根據照片的像素數和成品尺寸換算，算的是 PPI；如果是在描述印表機每英吋印多少點，才是設備的 DPI。</p>
+        <p data-dpi-text="labelExample">例如 1,200 px 寬的照片印成 4 英吋寬，就是 300 PPI。PaperScale 的「300 DPI」選項在照片尺寸換算中也是這個意思。即使印表機標示 1,200 DPI，也不會因此增加原照片的像素。</p>
+      </details>
+      <p class="guide-example" data-dpi-text="example">例如要印成 4 × 6 英吋，寬要有 4 × 300 = 1,200 px，高要有 6 × 300 = 1,800 px。若是橫式，就對調寬高。若照片和成品比例不同，要用裁切後保留的像素來核對。</p>
+      <p data-dpi-text="metric">如果尺寸是公分，先除以 2.54。成品寬 10 cm 時，300 PPI 約需要 1,181 px；800 px 寬的圖只能達到約 203 PPI。</p>
+      <p data-dpi-text="photoshop">在 Photoshop 可先關閉「重新取樣」，再輸入成品尺寸，查看像素不變時的解析度。在 InDesign 可到「連結」面板查看有效 PPI。送印前向店家確認成品尺寸、最低解析度及是否含出血。</p>
+      <p class="dpi-sources"><a href="https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/image-size-resolution-and-resampling.html">Adobe Photoshop</a><a href="https://helpx.adobe.com/indesign/desktop/troubleshoot/file-and-output-issues/pixelated-graphics.html">Adobe InDesign</a><a href="https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/printer-resolution.html" data-dpi-text="source">Adobe 印表機解析度</a></p>
+    </section>
+    </div>
+    <section id="formats" class="guide-topic" aria-labelledby="formatTitle"></section>
+    <section id="paper" class="guide-topic">
+      <h2 data-i18n="learn1Title">為什麼 A 系列能一直對折？</h2>
+      <p data-i18n="learn1Body"></p>
+      <p id="paperExample"></p>
+      <h3 data-i18n="learn2Title">台灣開數怎麼看？</h3>
+      <p data-i18n="learn2Body"></p>
+      <p id="regionalExample"></p>
+    </section>
+    <section id="photos" class="guide-topic">
+      <h2 data-i18n="learn3Title">照片洗多大才清楚？</h2>
+      <p data-i18n="learn3Body"></p>
+      <p id="cropExample"></p>
+      <p id="dpiFormula"></p>
+      <p class="guide-example">A4 · 210 × 297 mm · 300 DPI ≈ 2480 × 3508 px</p>
+    </section>
+    <section id="faq" class="guide-topic">
+      <h2 id="faqTitle">常見問題</h2>
+      <div id="faqList"></div>
+    </section>
+  </main>
+  <footer class="guide-footer"><b>PaperScale</b><p data-i18n="disclaimer"></p></footer>
+  <script type="module" src="src/js/knowledge.js"></script>
+  <script type="module" src="src/js/dpi-guide.js"></script>
+  <script type="module" src="src/js/format-guide.js"></script>
+  <script type="module" src="src/js/guide-illustrations.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">紙尺 PaperScale</title>
+  <desc id="d">紙張、相片尺寸與 DPI 換算工具：A3 紙張切成 A4 到 A8 的視覺示意。</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#dce1e7" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#f5f2e9" stop-opacity="1"/>
+      <stop offset=".42" stop-color="#f5f2e9" stop-opacity=".92"/>
+      <stop offset=".62" stop-color="#f5f2e9" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#1b2d48" flood-opacity=".16"/>
+    </filter>
+    <style>
+      text{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC","Hiragino Sans",Inter,system-ui,sans-serif}
+      .mono{font-family:ui-monospace,"Cascadia Mono",Consolas,Menlo,monospace}
+    </style>
+  </defs>
+
+  <!-- background: paper + measuring grid -->
+  <rect width="1200" height="630" fill="#f5f2e9"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#fade)"/>
+  <rect y="618" width="1200" height="12" fill="#153e75"/>
+
+  <!-- left: brand -->
+  <g transform="translate(72 84) scale(1.25)">
+    <rect width="64" height="64" rx="13" fill="#153e75"/>
+    <path d="M16 12h20l10 10v27H16z" fill="#fff"/>
+    <path d="M36 12v10h10z" fill="#a9cae8"/>
+    <path d="M23 27h14M23 32h10" fill="none" stroke="#769abf" stroke-width="2" stroke-linecap="round"/>
+    <rect x="23" y="36" width="31" height="15" rx="3" fill="#a9d4fb" stroke="#153e75" stroke-width="2"/>
+    <path d="M29 37v6m5-6v4m5-4v6m5-6v4m5-4v6" stroke="#153e75" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <text x="176" y="134" font-size="30" font-weight="700" fill="#2768ad" letter-spacing="2">PaperScale</text>
+
+  <text x="68" y="282" font-size="104" font-weight="900" fill="#172033" letter-spacing="6">紙尺</text>
+  <text x="72" y="346" font-size="34" font-weight="700" fill="#172033">紙張・相片尺寸與 DPI 換算</text>
+  <text x="72" y="392" font-size="23" fill="#647083">A4、4×6、4K 一眼比較，看見真實大小</text>
+
+  <!-- feature chips -->
+  <g font-size="19" font-weight="700" fill="#153e75">
+    <rect x="72" y="436" width="132" height="44" rx="22" fill="#eaf2fb" stroke="#bcd5f2"/>
+    <text x="138" y="465" text-anchor="middle">mm · inch</text>
+    <rect x="216" y="436" width="128" height="44" rx="22" fill="#eaf2fb" stroke="#bcd5f2"/>
+    <text x="280" y="465" text-anchor="middle">300 DPI</text>
+    <rect x="356" y="436" width="156" height="44" rx="22" fill="#153e75"/>
+    <text x="434" y="465" text-anchor="middle" fill="#fff">1:1 實體尺寸</text>
+  </g>
+
+  <!-- right: A3 sheet cut into A4 → A8 -->
+  <g>
+    <!-- width dimension -->
+    <g stroke="#2768ad" stroke-width="1.5" fill="none">
+      <path d="M620 104v14M1140 104v14M620 111h520"/>
+    </g>
+    <rect x="814" y="99" width="132" height="24" rx="6" fill="#f5f2e9"/>
+    <text x="880" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#2768ad" class="mono">A3 · 420 mm</text>
+
+    <g filter="url(#shadow)">
+      <rect x="620" y="131" width="520" height="367.7" rx="6" fill="#fff"/>
+    </g>
+    <g stroke="#153e75" stroke-width="2">
+      <rect x="620" y="131" width="260" height="367.7" fill="#153e75"/>
+      <rect x="880" y="131" width="260" height="183.85" fill="#2768ad"/>
+      <rect x="880" y="314.85" width="130" height="183.85" fill="#a9d4fb"/>
+      <rect x="1010" y="314.85" width="130" height="91.92" fill="#d7e8f9"/>
+      <rect x="1010" y="406.77" width="65" height="91.92" fill="#eaf2fb"/>
+      <rect x="1075" y="406.77" width="65" height="91.92" fill="#fff"/>
+    </g>
+    <rect x="620" y="131" width="520" height="367.7" rx="6" fill="none" stroke="#153e75" stroke-width="3"/>
+
+    <!-- labels -->
+    <g font-weight="800">
+      <text x="650" y="186" font-size="44" fill="#fff">A4</text>
+      <text x="651" y="214" font-size="17" fill="#a9cae8" class="mono">210 × 297 mm</text>
+      <text x="906" y="180" font-size="34" fill="#fff">A5</text>
+      <text x="907" y="205" font-size="15" fill="#d8e6f7" class="mono">148 × 210 mm</text>
+      <text x="898" y="354" font-size="26" fill="#153e75">A6</text>
+      <text x="1026" y="346" font-size="20" fill="#153e75">A7</text>
+      <text x="1042.5" y="458" font-size="16" fill="#153e75" text-anchor="middle">A8</text>
+      <text x="1107.5" y="458" font-size="16" fill="#153e75" text-anchor="middle">A8</text>
+    </g>
+    <!-- A3 tag + pixel readout -->
+    <rect x="620" y="522" width="520" height="52" rx="14" fill="#fff" stroke="#d9dde4"/>
+    <text x="644" y="555" font-size="19" fill="#647083">A3 @ 300 DPI</text>
+    <text x="1116" y="555" font-size="21" font-weight="700" fill="#153e75" text-anchor="end" class="mono">4961 × 3508 px</text>
+  </g>
+</svg>

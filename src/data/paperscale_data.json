@@ -1,0 +1,1953 @@
+{
+  "metadata": {
+    "reference_objects": [
+      {"id":"credit-card","kind":"card","width_mm":85.6,"height_mm":53.98},
+      {"id":"iphone-16","kind":"phone","name":"iPhone 16 (6.1″)","width_mm":71.6,"height_mm":147.6,"suggested_sizes":["A6","明信片","小卡","傳單","邀請卡"],"source_url":"https://support.apple.com/zh-tw/121029"},
+      {"id":"ipad-a16","kind":"tablet","name":"iPad 11″ (A16)","width_mm":179.5,"height_mm":248.6,"suggested_sizes":["A5","A4","B5","型錄","菜單"],"source_url":"https://support.apple.com/zh-tw/122240"},
+      {"id":"macbook-air-m4","kind":"laptop","name":"MacBook Air 13″ (M4)","width_mm":304.1,"height_mm":215,"view":"closed_top","suggested_sizes":["A4","A3","桌曆","文件夾","海報"],"source_url":"https://support.apple.com/zh-tw/122209"},
+      {"id":"twd-100","kind":"banknote","name":"NT$100","names":{"zh-Hant":"新臺幣 100 元紙鈔","zh-Hans":"新台币 100 元纸钞"},"width_mm":145,"height_mm":70,"source_url":"https://www.cbc.gov.tw/public/data/issue/money/a3/100.htm"}
+    ],
+    "local_name_sources": {"gainhow":"https://gainhow.tw/Content/doc/cht/faq/faq3_9.html","topone":"https://t1tool.topone-print.com.tw/t1_paper_size.html","cst":"https://www.cst-print.com/notice3.htm","taipeiprint":"https://taipeiprint.com/新手指南/尺寸查詢/","art":"https://www.si-sasagazo.org.tw/images/download/兒童繪畫比賽簡章.pdf","a4":"https://www.kaochin.com.tw/product/310","notebook":"https://www.kaochin.com.tw/product/detail7700"},
+    "project_name": "紙尺 PaperScale",
+    "base_unit": "mm",
+    "version": "2.0.0",
+    "conversion_rules": {
+      "cm": "mm / 10",
+      "inch": "mm / 25.4",
+      "px": "Math.round((mm / 25.4) * dpi)",
+      "megapixels": "Number(((width_px * height_px) / 1000000).toFixed(2))",
+      "max_print_mm_at_300dpi": "Math.round((px / 300) * 25.4)"
+    },
+    "dpi_presets": [
+      {
+        "dpi": 72,
+        "label": "72 DPI (網頁 / 傳統螢幕)",
+        "category": "screen",
+        "description": "早期螢幕標準與網頁圖片預覽"
+      },
+      {
+        "dpi": 96,
+        "label": "96 DPI (Windows 螢幕 / UI 設計)",
+        "category": "screen",
+        "description": "現代桌面螢幕與網頁 CSS 基準"
+      },
+      {
+        "dpi": 150,
+        "label": "150 DPI (大圖輸出 / 噴墨草稿)",
+        "category": "print_draft",
+        "description": "遠距離觀看的大型海報、展架與快速打樣"
+      },
+      {
+        "dpi": 300,
+        "label": "300 DPI (標準商業印刷 / 相片沖洗)",
+        "category": "print_standard",
+        "description": "傳單、書籍、雜誌與相片沖洗的黃金標準"
+      },
+      {
+        "dpi": 600,
+        "label": "600 DPI (高精細藝術微噴 / 線稿)",
+        "category": "print_high",
+        "description": "畫冊、精密工程圖與高級藝術品複製"
+      }
+    ],
+    "camera_megapixel_presets_metadata": {
+      "verified_on": "2026-11-30",
+      "market": "TW",
+      "market_tiers": {
+        "flagship": "旗艦",
+        "upper_midrange": "中高階",
+        "midrange": "中階"
+      },
+      "selection_note": "台灣市場代表機型，定位僅供分類，非銷量排名。",
+      "phone_dimensions_note": "手機寬高以標示畫素及 4:3 估算，非原廠公布的輸出寬高。感光元件參考不代表手機提供相同畫素的輸出模式。實際尺寸依鏡頭、比例、裁切與相機模式而異，請以原始檔資訊為準。"
+    },
+    "camera_megapixel_presets": [
+      {
+        "id": "video-1080p",
+        "category": "video_frame",
+        "label": "1080p Full HD 影格",
+        "mp": 2,
+        "width_px": 1920,
+        "height_px": 1080,
+        "aspect_ratio": "16:9",
+        "pixel_dimensions_basis": "example"
+      },
+      {
+        "id": "video-4k",
+        "category": "video_frame",
+        "label": "4K UHD 影格",
+        "mp": 8,
+        "width_px": 3840,
+        "height_px": 2160,
+        "aspect_ratio": "16:9",
+        "pixel_dimensions_basis": "example"
+      },
+      {
+        "id": "video-8k",
+        "category": "video_frame",
+        "label": "8K UHD 影格",
+        "mp": 33,
+        "width_px": 7680,
+        "height_px": 4320,
+        "aspect_ratio": "16:9",
+        "pixel_dimensions_basis": "example"
+      },
+      {
+        "id": "generic-12",
+        "category": "generic",
+        "label": "通用 12 MP 圖片",
+        "mp": 12,
+        "width_px": 4000,
+        "height_px": 3000,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "example"
+      },
+      {
+        "id": "generic-24",
+        "category": "generic",
+        "label": "通用 24 MP 圖片",
+        "mp": 24,
+        "width_px": 6000,
+        "height_px": 4000,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "example"
+      },
+      {
+        "id": "generic-48",
+        "category": "generic",
+        "label": "通用 48 MP 圖片",
+        "mp": 48,
+        "width_px": 8000,
+        "height_px": 6000,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "example"
+      },
+      {
+        "id": "generic-60",
+        "category": "generic",
+        "label": "通用 60 MP 圖片",
+        "mp": 60,
+        "width_px": 9504,
+        "height_px": 6336,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "example"
+      },
+      {
+        "id": "canon-r50",
+        "category": "interchangeable_lens",
+        "model": "Canon EOS R50",
+        "camera_type": "mirrorless",
+        "sensor_format": "APS-C",
+        "label": "Canon EOS R50 · 最大原生靜態照片",
+        "mode": "native_large_still",
+        "mp": 24,
+        "sensor_effective_mp": 24.2,
+        "width_px": 6000,
+        "height_px": 4000,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "manufacturer_still_dimensions",
+        "source_url": "https://cam.start.canon/hy/C011/manual/html/UG-11_Reference_0090.html"
+      },
+      {
+        "id": "nikon-z6iii",
+        "category": "interchangeable_lens",
+        "model": "Nikon Z6III",
+        "camera_type": "mirrorless",
+        "sensor_format": "full_frame",
+        "label": "Nikon Z6III · 最大原生靜態照片",
+        "mode": "native_large_still",
+        "mp": 24.39,
+        "sensor_effective_mp": 24.5,
+        "width_px": 6048,
+        "height_px": 4032,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "manufacturer_still_dimensions",
+        "source_url": "https://onlinemanual.nikonimglib.com/z6III/en/specifications_396.html"
+      },
+      {
+        "id": "pentax-k3-iii",
+        "category": "interchangeable_lens",
+        "model": "PENTAX K-3 Mark III",
+        "camera_type": "dslr",
+        "sensor_format": "APS-C",
+        "label": "PENTAX K-3 Mark III · 最大原生靜態照片",
+        "mode": "native_large_still",
+        "mp": 25.56,
+        "sensor_effective_mp": 25.73,
+        "width_px": 6192,
+        "height_px": 4128,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "manufacturer_still_dimensions",
+        "source_url": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+      },
+      {
+        "id": "canon-90d",
+        "category": "interchangeable_lens",
+        "model": "Canon EOS 90D",
+        "camera_type": "dslr",
+        "sensor_format": "APS-C",
+        "label": "Canon EOS 90D · 最大原生靜態照片",
+        "mode": "native_large_still",
+        "mp": 32.29,
+        "sensor_effective_mp": 32.5,
+        "width_px": 6960,
+        "height_px": 4640,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "manufacturer_still_dimensions",
+        "source_url": "https://downloads.canon.com/nw/camera/products/eos/90d/specs/eos-90d-specifications.pdf"
+      },
+      {
+        "id": "canon-r6-iii",
+        "category": "interchangeable_lens",
+        "model": "Canon EOS R6 Mark III",
+        "camera_type": "mirrorless",
+        "sensor_format": "full_frame",
+        "label": "Canon EOS R6 Mark III · 最大原生靜態照片",
+        "mode": "native_large_still",
+        "mp": 32.29,
+        "sensor_effective_mp": 32.5,
+        "width_px": 6960,
+        "height_px": 4640,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "manufacturer_still_dimensions",
+        "source_url": "https://cam.start.canon/en/C022/manual/html/UG-11_Reference_0090.html"
+      },
+      {
+        "id": "sony-a7-v",
+        "category": "interchangeable_lens",
+        "model": "Sony α7 V",
+        "camera_type": "mirrorless",
+        "sensor_format": "full_frame",
+        "label": "Sony α7 V · 最大原生靜態照片",
+        "mode": "native_large_still",
+        "mp": 32.74,
+        "sensor_effective_mp": 33,
+        "width_px": 7008,
+        "height_px": 4672,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "manufacturer_still_dimensions",
+        "source_url": "https://www.sony.com/lr/electronics/interchangeable-lens-cameras/ilce-7m5/specifications"
+      },
+      {
+        "id": "fujifilm-x-t5",
+        "category": "interchangeable_lens",
+        "model": "Fujifilm X-T5",
+        "camera_type": "mirrorless",
+        "sensor_format": "APS-C",
+        "label": "Fujifilm X-T5 · 最大原生靜態照片",
+        "mode": "native_large_still",
+        "mp": 39.81,
+        "sensor_effective_mp": 40.2,
+        "width_px": 7728,
+        "height_px": 5152,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "manufacturer_still_dimensions",
+        "source_url": "https://www.fujifilm-x.com/en-us/products/cameras/x-t5/specifications/"
+      },
+      {
+        "id": "canon-r5-ii",
+        "category": "interchangeable_lens",
+        "model": "Canon EOS R5 Mark II",
+        "camera_type": "mirrorless",
+        "sensor_format": "full_frame",
+        "label": "Canon EOS R5 Mark II · 最大原生靜態照片",
+        "mode": "native_large_still",
+        "mp": 44.76,
+        "sensor_effective_mp": 45,
+        "width_px": 8192,
+        "height_px": 5464,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "manufacturer_still_dimensions",
+        "source_url": "https://cam.start.canon/en/C017/manual/html/UG-10_Reference_0110.html"
+      },
+      {
+        "id": "nikon-z8",
+        "category": "interchangeable_lens",
+        "model": "Nikon Z 8",
+        "camera_type": "mirrorless",
+        "sensor_format": "full_frame",
+        "label": "Nikon Z 8 · 最大原生靜態照片",
+        "mode": "native_large_still",
+        "mp": 45.44,
+        "sensor_effective_mp": 45.7,
+        "width_px": 8256,
+        "height_px": 5504,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "manufacturer_still_dimensions",
+        "source_url": "https://onlinemanual.nikonimglib.com/z8/en/specifications_384.html"
+      },
+      {
+        "id": "sony-a7r-v",
+        "category": "interchangeable_lens",
+        "model": "Sony α7R V",
+        "camera_type": "mirrorless",
+        "sensor_format": "full_frame",
+        "label": "Sony α7R V · 最大原生靜態照片",
+        "mode": "native_large_still",
+        "mp": 60.22,
+        "sensor_effective_mp": 61,
+        "width_px": 9504,
+        "height_px": 6336,
+        "aspect_ratio": "3:2",
+        "pixel_dimensions_basis": "manufacturer_still_dimensions",
+        "source_url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm5/specifications"
+      },
+      {
+        "id": "fujifilm-gfx100-ii",
+        "category": "interchangeable_lens",
+        "model": "Fujifilm GFX100 II",
+        "camera_type": "mirrorless",
+        "sensor_format": "medium_format",
+        "label": "Fujifilm GFX100 II · 最大原生靜態照片",
+        "mode": "native_large_still",
+        "mp": 101.76,
+        "sensor_effective_mp": 102,
+        "width_px": 11648,
+        "height_px": 8736,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "manufacturer_still_dimensions",
+        "source_url": "https://www.fujifilm-x.com/global/products/cameras/gfx100-ii/specifications/"
+      },
+      {
+        "id": "iphone18-pro-24",
+        "category": "smartphone",
+        "market_tier": "flagship",
+        "model": "iPhone 18 Pro／18 Pro Max",
+        "label": "iPhone 18 Pro／18 Pro Max · 24 MP 主相機輸出（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 24,
+        "sensor_mp": 48,
+        "width_px": 5656,
+        "height_px": 4242,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://www.apple.com/tw/iphone-18-pro/specs/"
+      },
+      {
+        "id": "iphone18-pro-48",
+        "category": "smartphone",
+        "market_tier": "flagship",
+        "model": "iPhone 18 Pro／18 Pro Max",
+        "label": "iPhone 18 Pro／18 Pro Max · 48 MP 高解析模式（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 48,
+        "sensor_mp": 48,
+        "width_px": 8000,
+        "height_px": 6000,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://www.apple.com/tw/iphone-18-pro/specs/"
+      },
+      {
+        "id": "iphone17-pro-24",
+        "category": "smartphone",
+        "market_tier": "flagship",
+        "model": "iPhone 17 Pro／17 Pro Max",
+        "label": "iPhone 17 Pro／17 Pro Max · 24 MP 主相機輸出（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 24,
+        "sensor_mp": 48,
+        "width_px": 5656,
+        "height_px": 4242,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://support.apple.com/zh-tw/125090"
+      },
+      {
+        "id": "iphone17-pro-48",
+        "category": "smartphone",
+        "market_tier": "flagship",
+        "model": "iPhone 17 Pro／17 Pro Max",
+        "label": "iPhone 17 Pro／17 Pro Max · 48 MP 高解析模式（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 48,
+        "sensor_mp": 48,
+        "width_px": 8000,
+        "height_px": 6000,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://support.apple.com/zh-tw/125090"
+      },
+      {
+        "id": "s26-ultra-12",
+        "category": "smartphone",
+        "market_tier": "flagship",
+        "model": "Samsung Galaxy S26 Ultra",
+        "label": "Samsung Galaxy S26 Ultra · 12 MP 拍照輸出（依設定）（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 12,
+        "sensor_mp": 200,
+        "width_px": 4000,
+        "height_px": 3000,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10010450/"
+      },
+      {
+        "id": "s26-ultra-24",
+        "category": "smartphone",
+        "market_tier": "flagship",
+        "model": "Samsung Galaxy S26 Ultra",
+        "label": "Samsung Galaxy S26 Ultra · 24 MP 拍照輸出（依設定）（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 24,
+        "sensor_mp": 200,
+        "width_px": 5656,
+        "height_px": 4242,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10010450/"
+      },
+      {
+        "id": "s26-ultra-200",
+        "category": "smartphone",
+        "market_tier": "flagship",
+        "model": "Samsung Galaxy S26 Ultra",
+        "label": "Samsung Galaxy S26 Ultra · 200 MP 主鏡頭高解析拍攝（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 200,
+        "sensor_mp": 200,
+        "width_px": 16328,
+        "height_px": 12246,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://www.samsung.com/tw/smartphones/galaxy-s26-ultra/"
+      },
+      {
+        "id": "pixel11-pro-50",
+        "category": "smartphone",
+        "market_tier": "flagship",
+        "model": "Google Pixel 11 Pro／Pro XL",
+        "label": "Google Pixel 11 Pro／Pro XL · 最高 50 MP 高解析模式（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 50,
+        "sensor_mp": 50,
+        "width_px": 8164,
+        "height_px": 6123,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://store.google.com/tw/product/pixel_11_pro_specs?hl=zh-TW"
+      },
+      {
+        "id": "xiaomi18-pro-200",
+        "category": "smartphone",
+        "market_tier": "flagship",
+        "model": "Xiaomi 18 Pro",
+        "label": "Xiaomi 18 Pro · 200 MP 主鏡頭高解析模式（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 200,
+        "sensor_mp": 200,
+        "width_px": 16328,
+        "height_px": 12246,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://www.mi.com/tw/product/xiaomi-18-pro/specs/"
+      },
+      {
+        "id": "xiaomi17t-pro-50",
+        "category": "smartphone",
+        "market_tier": "flagship",
+        "model": "Xiaomi 17T Pro",
+        "label": "Xiaomi 17T Pro · 50 MP 主鏡頭高解析模式（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 50,
+        "sensor_mp": 50,
+        "width_px": 8164,
+        "height_px": 6123,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://www.mi.com/tw/product/xiaomi-17t-pro/specs/"
+      },
+      {
+        "id": "galaxy-a57-50",
+        "category": "smartphone",
+        "market_tier": "upper_midrange",
+        "model": "Samsung Galaxy A57 5G",
+        "label": "Samsung Galaxy A57 5G · 50 MP 主鏡頭高解析模式（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 50,
+        "sensor_mp": 50,
+        "width_px": 8164,
+        "height_px": 6123,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://news.samsung.com/uk/samsung-unveils-galaxy-a57-5g-and-galaxy-a37-5g-packing-pro-level-features-at-awesome-price"
+      },
+      {
+        "id": "poco-x8-pro-50",
+        "category": "smartphone",
+        "market_tier": "upper_midrange",
+        "model": "POCO X8 Pro",
+        "label": "POCO X8 Pro · 50 MP 主鏡頭高解析模式（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 50,
+        "sensor_mp": 50,
+        "width_px": 8164,
+        "height_px": 6123,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://www.mi.com/tw/product/poco-x8-pro/specs/"
+      },
+      {
+        "id": "galaxy-a37-50",
+        "category": "smartphone",
+        "market_tier": "midrange",
+        "model": "Samsung Galaxy A37 5G",
+        "label": "Samsung Galaxy A37 5G · 50 MP 主鏡頭高解析模式（尺寸估算）",
+        "mode": "documented_photo_mode",
+        "mp": 50,
+        "sensor_mp": 50,
+        "width_px": 8164,
+        "height_px": 6123,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_mode_mp_4_3",
+        "source_url": "https://news.samsung.com/uk/samsung-unveils-galaxy-a57-5g-and-galaxy-a37-5g-packing-pro-level-features-at-awesome-price"
+      },
+      {
+        "id": "pixel10a-48",
+        "category": "smartphone",
+        "market_tier": "midrange",
+        "model": "Google Pixel 10a",
+        "label": "Google Pixel 10a · 48 MP 主鏡頭感光元件參考（尺寸估算）",
+        "mode": "sensor_reference",
+        "mp": 48,
+        "sensor_mp": 48,
+        "width_px": 8000,
+        "height_px": 6000,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_sensor_mp_4_3",
+        "source_url": "https://store.google.com/tw/category/phones?hl=zh-TW"
+      },
+      {
+        "id": "vivo-v70-50",
+        "category": "smartphone",
+        "market_tier": "upper_midrange",
+        "model": "vivo V70",
+        "label": "vivo V70 · 50 MP 主鏡頭感光元件參考（尺寸估算）",
+        "mode": "sensor_reference",
+        "mp": 50,
+        "sensor_mp": 50,
+        "width_px": 8164,
+        "height_px": 6123,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_sensor_mp_4_3",
+        "source_url": "https://www.vivo.com/tw/products/param/v70"
+      },
+      {
+        "id": "oppo-reno15-50",
+        "category": "smartphone",
+        "market_tier": "midrange",
+        "model": "OPPO Reno15 5G",
+        "label": "OPPO Reno15 5G · 50 MP 主鏡頭感光元件參考（尺寸估算）",
+        "mode": "sensor_reference",
+        "mp": 50,
+        "sensor_mp": 50,
+        "width_px": 8164,
+        "height_px": 6123,
+        "aspect_ratio": "4:3",
+        "pixel_dimensions_basis": "estimated_from_sensor_mp_4_3",
+        "source_url": "https://www.oppo.com/tw/smartphones/series-reno/reno15/specs/"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "iso_a",
+      "name": "ISO A 系列",
+      "description": "國際標準最常用紙張規格，長寬比為 1:√2，對折後比例不變",
+      "cut_sheet_base": "a0"
+    },
+    {
+      "id": "iso_b",
+      "name": "ISO B 系列",
+      "description": "尺寸介於相鄰兩個 A 系列之間，常用於海報、書籍與證件",
+      "cut_sheet_base": "b0"
+    },
+    {
+      "id": "iso_c",
+      "name": "ISO C 系列",
+      "description": "專為信封設計，尺寸略大於同號數的 A 系列紙張",
+      "cut_sheet_base": "c0"
+    },
+    {
+      "id": "tw_chrysanthemum",
+      "name": "台灣菊版 (G 系列)",
+      "description": "台灣印刷廠常用規格，全開為 635×889mm，裁切出血後與 ISO A 系列相近",
+      "cut_sheet_base": "g1"
+    },
+    {
+      "id": "tw_46",
+      "name": "台灣四六版 (K 系列)",
+      "description": "台灣最傳統的書籍、美術畫紙與學校考卷規格，全開為 787×1092mm",
+      "cut_sheet_base": "k1"
+    },
+    {
+      "id": "north_america",
+      "name": "北美標準 (ANSI)",
+      "description": "美國、加拿大與墨西哥常用的辦公與印刷標準",
+      "cut_sheet_base": null
+    },
+    {
+      "id": "photo_standard",
+      "name": "相片沖洗尺寸 (R 系列 & 證件照)",
+      "description": "常見實體相片沖洗規格，對應數位相機 3:2 與 4:3 長寬比",
+      "cut_sheet_base": null
+    },
+    {
+      "id": "everyday_objects",
+      "name": "生活參照物",
+      "description": "用於畫布疊加對比的日常物品尺寸，建立直覺空間感",
+      "cut_sheet_base": null
+    }
+  ],
+  "papers": [
+    {
+      "id": "a0",
+      "category": "iso_a",
+      "name": "A0",
+      "alias": [
+        "ISO A0"
+      ],
+      "width_mm": 841,
+      "height_mm": 1189,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/1",
+      "cut_grid": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "use_cases": [
+        "大型海報",
+        "建築工程圖",
+        "掛圖"
+      ]
+    },
+    {
+      "id": "a1",
+      "category": "iso_a",
+      "name": "A1",
+      "alias": [
+        "ISO A1"
+      ],
+      "width_mm": 594,
+      "height_mm": 841,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/2",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.5,
+        "w": 1,
+        "h": 0.5
+      },
+      "use_cases": [
+        "海報",
+        "簡報展示板",
+        "工程藍圖"
+      ]
+    },
+    {
+      "id": "a2",
+      "category": "iso_a",
+      "name": "A2",
+      "alias": [
+        "ISO A2"
+      ],
+      "width_mm": 420,
+      "height_mm": 594,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/4",
+      "cut_grid": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "use_cases": [
+        "中型海報",
+        "月曆",
+        "設計圖稿"
+      ]
+    },
+    {
+      "id": "a3",
+      "category": "iso_a",
+      "name": "A3",
+      "alias": [
+        "ISO A3"
+      ],
+      "width_mm": 297,
+      "height_mm": 420,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/8",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.25
+      },
+      "use_cases": [
+        "大圖輸出",
+        "菜單",
+        "小型海報",
+        "圖表"
+      ]
+    },
+    {
+      "id": "a4",
+      "category": "iso_a",
+      "local_names": {
+        "zh-TW": {"label":"常見影印紙尺寸 · 菊八開成品","aliases":["A4影印紙","菊八開成品","菊8開成品"],"sources":["topone","a4"]}
+      },
+      "name": "A4",
+      "alias": [
+        "ISO A4",
+        "菊8開(成品)"
+      ],
+      "width_mm": 210,
+      "height_mm": 297,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/16",
+      "cut_grid": {
+        "x": 0.25,
+        "y": 0,
+        "w": 0.25,
+        "h": 0.25
+      },
+      "use_cases": [
+        "標準文件",
+        "合約",
+        "影印紙",
+        "雜誌"
+      ]
+    },
+    {
+      "id": "a5",
+      "category": "iso_a",
+      "local_names": {
+        "zh-TW": {"label":"25K（部分文具商品） · 菊十六開成品","aliases":["25K","25開","25開筆記本","菊十六開成品","菊16開成品"],"sources":["topone","notebook"]}
+      },
+      "name": "A5",
+      "alias": [
+        "ISO A5",
+        "菊16開(成品)"
+      ],
+      "width_mm": 148,
+      "height_mm": 210,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/32",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.125,
+        "w": 0.25,
+        "h": 0.125
+      },
+      "use_cases": [
+        "筆記本",
+        "手冊",
+        "傳單",
+        "小說"
+      ]
+    },
+    {
+      "id": "a6",
+      "category": "iso_a",
+      "name": "A6",
+      "alias": [
+        "ISO A6",
+        "菊32開(成品)",
+        "4x6明信片(近似)"
+      ],
+      "width_mm": 105,
+      "height_mm": 148,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/64",
+      "cut_grid": {
+        "x": 0.125,
+        "y": 0,
+        "w": 0.125,
+        "h": 0.125
+      },
+      "use_cases": [
+        "明信片",
+        "口袋筆記本",
+        "DM"
+      ]
+    },
+    {
+      "id": "a7",
+      "category": "iso_a",
+      "name": "A7",
+      "alias": [
+        "ISO A7"
+      ],
+      "width_mm": 74,
+      "height_mm": 105,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/128",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.0625,
+        "w": 0.125,
+        "h": 0.0625
+      },
+      "use_cases": [
+        "便條紙",
+        "識別證",
+        "小卡片"
+      ]
+    },
+    {
+      "id": "a8",
+      "category": "iso_a",
+      "name": "A8",
+      "alias": [
+        "ISO A8"
+      ],
+      "width_mm": 52,
+      "height_mm": 74,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/256",
+      "cut_grid": {
+        "x": 0.0625,
+        "y": 0,
+        "w": 0.0625,
+        "h": 0.0625
+      },
+      "use_cases": [
+        "名片(近似)",
+        "貼紙",
+        "標籤"
+      ]
+    },
+    {
+      "id": "a9",
+      "category": "iso_a",
+      "name": "A9",
+      "alias": [
+        "ISO A9"
+      ],
+      "width_mm": 37,
+      "height_mm": 52,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/512",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.03125,
+        "w": 0.0625,
+        "h": 0.03125
+      },
+      "use_cases": [
+        "小型標籤",
+        "票券"
+      ]
+    },
+    {
+      "id": "a10",
+      "category": "iso_a",
+      "name": "A10",
+      "alias": [
+        "ISO A10"
+      ],
+      "width_mm": 26,
+      "height_mm": 37,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/1024",
+      "cut_grid": {
+        "x": 0.03125,
+        "y": 0,
+        "w": 0.03125,
+        "h": 0.03125
+      },
+      "use_cases": [
+        "郵票",
+        "微型標籤"
+      ]
+    },
+    {
+      "id": "b0",
+      "category": "iso_b",
+      "name": "B0",
+      "alias": [
+        "ISO B0"
+      ],
+      "width_mm": 1000,
+      "height_mm": 1414,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/1",
+      "cut_grid": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "use_cases": [
+        "超大型海報",
+        "展覽看板"
+      ]
+    },
+    {
+      "id": "b1",
+      "category": "iso_b",
+      "name": "B1",
+      "alias": [
+        "ISO B1"
+      ],
+      "width_mm": 707,
+      "height_mm": 1000,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/2",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.5,
+        "w": 1,
+        "h": 0.5
+      },
+      "use_cases": [
+        "商業海報",
+        "電影海報"
+      ]
+    },
+    {
+      "id": "b2",
+      "category": "iso_b",
+      "name": "B2",
+      "alias": [
+        "ISO B2"
+      ],
+      "width_mm": 500,
+      "height_mm": 707,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/4",
+      "cut_grid": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "use_cases": [
+        "宣傳海報",
+        "掛曆"
+      ]
+    },
+    {
+      "id": "b3",
+      "category": "iso_b",
+      "name": "B3",
+      "alias": [
+        "ISO B3"
+      ],
+      "width_mm": 353,
+      "height_mm": 500,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/8",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.25
+      },
+      "use_cases": [
+        "車廂廣告",
+        "小型海報"
+      ]
+    },
+    {
+      "id": "b4",
+      "category": "iso_b",
+      "name": "B4",
+      "alias": [
+        "ISO B4",
+        "8開(近似)"
+      ],
+      "width_mm": 250,
+      "height_mm": 353,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/16",
+      "cut_grid": {
+        "x": 0.25,
+        "y": 0,
+        "w": 0.25,
+        "h": 0.25
+      },
+      "use_cases": [
+        "試卷",
+        "樂譜",
+        "報紙對開"
+      ]
+    },
+    {
+      "id": "b5",
+      "category": "iso_b",
+      "name": "B5",
+      "alias": [
+        "ISO B5",
+        "16開(近似)"
+      ],
+      "width_mm": 176,
+      "height_mm": 250,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/32",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.125,
+        "w": 0.25,
+        "h": 0.125
+      },
+      "use_cases": [
+        "教科書",
+        "筆記本",
+        "論文"
+      ]
+    },
+    {
+      "id": "b6",
+      "category": "iso_b",
+      "name": "B6",
+      "alias": [
+        "ISO B6",
+        "32開(近似)"
+      ],
+      "width_mm": 125,
+      "height_mm": 176,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/64",
+      "cut_grid": {
+        "x": 0.125,
+        "y": 0,
+        "w": 0.125,
+        "h": 0.125
+      },
+      "use_cases": [
+        "輕小說",
+        "漫畫單行本",
+        "手冊"
+      ]
+    },
+    {
+      "id": "b7",
+      "category": "iso_b",
+      "name": "B7",
+      "alias": [
+        "ISO B7"
+      ],
+      "width_mm": 88,
+      "height_mm": 125,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/128",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.0625,
+        "w": 0.125,
+        "h": 0.0625
+      },
+      "use_cases": [
+        "護照 (ID-3)",
+        "隨身手冊"
+      ]
+    },
+    {
+      "id": "b8",
+      "category": "iso_b",
+      "name": "B8",
+      "alias": [
+        "ISO B8"
+      ],
+      "width_mm": 62,
+      "height_mm": 88,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/256",
+      "cut_grid": {
+        "x": 0.0625,
+        "y": 0,
+        "w": 0.0625,
+        "h": 0.0625
+      },
+      "use_cases": [
+        "撲克牌",
+        "集點卡"
+      ]
+    },
+    {
+      "id": "b9",
+      "category": "iso_b",
+      "name": "B9",
+      "alias": [
+        "ISO B9"
+      ],
+      "width_mm": 44,
+      "height_mm": 62,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/512",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.03125,
+        "w": 0.0625,
+        "h": 0.03125
+      },
+      "use_cases": [
+        "小型吊牌"
+      ]
+    },
+    {
+      "id": "b10",
+      "category": "iso_b",
+      "name": "B10",
+      "alias": [
+        "ISO B10"
+      ],
+      "width_mm": 31,
+      "height_mm": 44,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/1024",
+      "cut_grid": {
+        "x": 0.03125,
+        "y": 0,
+        "w": 0.03125,
+        "h": 0.03125
+      },
+      "use_cases": [
+        "微型標籤"
+      ]
+    },
+    {
+      "id": "c0",
+      "category": "iso_c",
+      "name": "C0",
+      "alias": [
+        "ISO C0"
+      ],
+      "width_mm": 917,
+      "height_mm": 1297,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/1",
+      "cut_grid": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "use_cases": [
+        "可容納 A0 的大型信封/資料袋"
+      ]
+    },
+    {
+      "id": "c1",
+      "category": "iso_c",
+      "name": "C1",
+      "alias": [
+        "ISO C1"
+      ],
+      "width_mm": 648,
+      "height_mm": 917,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/2",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.5,
+        "w": 1,
+        "h": 0.5
+      },
+      "use_cases": [
+        "可容納 A1 的資料袋"
+      ]
+    },
+    {
+      "id": "c2",
+      "category": "iso_c",
+      "name": "C2",
+      "alias": [
+        "ISO C2"
+      ],
+      "width_mm": 458,
+      "height_mm": 648,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/4",
+      "cut_grid": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "use_cases": [
+        "可容納 A2 的資料袋"
+      ]
+    },
+    {
+      "id": "c3",
+      "category": "iso_c",
+      "name": "C3",
+      "alias": [
+        "ISO C3"
+      ],
+      "width_mm": 324,
+      "height_mm": 458,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/8",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.25
+      },
+      "use_cases": [
+        "可容納 A3 的公文袋"
+      ]
+    },
+    {
+      "id": "c4",
+      "category": "iso_c",
+      "name": "C4",
+      "alias": [
+        "ISO C4"
+      ],
+      "width_mm": 229,
+      "height_mm": 324,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/16",
+      "cut_grid": {
+        "x": 0.25,
+        "y": 0,
+        "w": 0.25,
+        "h": 0.25
+      },
+      "use_cases": [
+        "可平放 A4 紙張的公文信封"
+      ]
+    },
+    {
+      "id": "c5",
+      "category": "iso_c",
+      "name": "C5",
+      "alias": [
+        "ISO C5"
+      ],
+      "width_mm": 162,
+      "height_mm": 229,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/32",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.125,
+        "w": 0.25,
+        "h": 0.125
+      },
+      "use_cases": [
+        "可容納 A5 或對折 A4 的信封"
+      ]
+    },
+    {
+      "id": "c6",
+      "category": "iso_c",
+      "name": "C6",
+      "alias": [
+        "ISO C6"
+      ],
+      "width_mm": 114,
+      "height_mm": 162,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/64",
+      "cut_grid": {
+        "x": 0.125,
+        "y": 0,
+        "w": 0.125,
+        "h": 0.125
+      },
+      "use_cases": [
+        "明信片信封",
+        "對折兩次 A4 的信封"
+      ]
+    },
+    {
+      "id": "c7",
+      "category": "iso_c",
+      "name": "C7",
+      "alias": [
+        "ISO C7"
+      ],
+      "width_mm": 81,
+      "height_mm": 114,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/128",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.0625,
+        "w": 0.125,
+        "h": 0.0625
+      },
+      "use_cases": [
+        "小型邀請函信封"
+      ]
+    },
+    {
+      "id": "c8",
+      "category": "iso_c",
+      "name": "C8",
+      "alias": [
+        "ISO C8"
+      ],
+      "width_mm": 57,
+      "height_mm": 81,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/256",
+      "cut_grid": {
+        "x": 0.0625,
+        "y": 0,
+        "w": 0.0625,
+        "h": 0.0625
+      },
+      "use_cases": [
+        "迷你禮品卡信封"
+      ]
+    },
+    {
+      "id": "c9",
+      "category": "iso_c",
+      "name": "C9",
+      "alias": [
+        "ISO C9"
+      ],
+      "width_mm": 40,
+      "height_mm": 57,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/512",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.03125,
+        "w": 0.0625,
+        "h": 0.03125
+      },
+      "use_cases": [
+        "微型信封"
+      ]
+    },
+    {
+      "id": "c10",
+      "category": "iso_c",
+      "name": "C10",
+      "alias": [
+        "ISO C10"
+      ],
+      "width_mm": 28,
+      "height_mm": 40,
+      "aspect_ratio": "1:1.414",
+      "cut_fraction": "1/1024",
+      "cut_grid": {
+        "x": 0.03125,
+        "y": 0,
+        "w": 0.03125,
+        "h": 0.03125
+      },
+      "use_cases": [
+        "微型信封"
+      ]
+    },
+    {
+      "id": "g1",
+      "category": "tw_chrysanthemum",
+      "local_names": {
+        "zh-TW": {"label":"菊全紙","aliases":["菊全紙","菊版全紙","G1K"],"sources":["gainhow"]}
+      },
+      "name": "菊全開 (G1)",
+      "alias": [
+        "菊全",
+        "大度全開"
+      ],
+      "width_mm": 635,
+      "height_mm": 889,
+      "aspect_ratio": "1:1.400",
+      "cut_fraction": "1/1",
+      "cut_grid": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "use_cases": [
+        "台灣印刷全開大紙(含出血修邊)"
+      ]
+    },
+    {
+      "id": "g2",
+      "category": "tw_chrysanthemum",
+      "local_names": {
+        "zh-TW": {"label":"菊半開","aliases":["菊半開","菊二開","G2K"],"sources":["topone"]}
+      },
+      "name": "菊對開 (G2)",
+      "alias": [
+        "菊2開",
+        "菊半開"
+      ],
+      "width_mm": 444,
+      "height_mm": 635,
+      "aspect_ratio": "1:1.430",
+      "cut_fraction": "1/2",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.5,
+        "w": 1,
+        "h": 0.5
+      },
+      "use_cases": [
+        "台灣印刷海報(修邊後為 A2)"
+      ]
+    },
+    {
+      "id": "g4",
+      "category": "tw_chrysanthemum",
+      "local_names": {
+        "zh-TW": {"label":"菊四開 · 裁切前","aliases":["菊四開","G4K"],"sources":["topone"]}
+      },
+      "name": "菊4開 (G4)",
+      "alias": [
+        "菊四開"
+      ],
+      "width_mm": 317,
+      "height_mm": 444,
+      "aspect_ratio": "1:1.401",
+      "cut_fraction": "1/4",
+      "cut_grid": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "use_cases": [
+        "宣傳海報、設計稿(修邊後為 A3)"
+      ]
+    },
+    {
+      "id": "g8",
+      "category": "tw_chrysanthemum",
+      "local_names": {
+        "zh-TW": {"label":"菊八開 · 裁切前","aliases":["菊八開","G8K"],"sources":["topone"]}
+      },
+      "name": "菊8開 (G8)",
+      "alias": [
+        "菊八開",
+        "A4毛邊"
+      ],
+      "width_mm": 222,
+      "height_mm": 317,
+      "aspect_ratio": "1:1.428",
+      "cut_fraction": "1/8",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.25
+      },
+      "use_cases": [
+        "DM、型錄、雜誌(修邊後為 A4)"
+      ]
+    },
+    {
+      "id": "g16",
+      "category": "tw_chrysanthemum",
+      "local_names": {
+        "zh-TW": {"label":"菊十六開 · 裁切前","aliases":["菊十六開","G16K"],"sources":["topone"]}
+      },
+      "name": "菊16開 (G16)",
+      "alias": [
+        "菊十六開",
+        "A5毛邊"
+      ],
+      "width_mm": 158,
+      "height_mm": 222,
+      "aspect_ratio": "1:1.405",
+      "cut_fraction": "1/16",
+      "cut_grid": {
+        "x": 0.25,
+        "y": 0,
+        "w": 0.25,
+        "h": 0.25
+      },
+      "use_cases": [
+        "書籍、手冊(修邊後為 A5)"
+      ]
+    },
+    {
+      "id": "g32",
+      "category": "tw_chrysanthemum",
+      "local_names": {
+        "zh-TW": {"label":"菊三十二開 · 裁切前","aliases":["菊三十二開","G32K"],"sources":["cst"]}
+      },
+      "name": "菊32開 (G32)",
+      "alias": [
+        "菊三十二開",
+        "A6毛邊"
+      ],
+      "width_mm": 111,
+      "height_mm": 158,
+      "aspect_ratio": "1:1.423",
+      "cut_fraction": "1/32",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.125,
+        "w": 0.25,
+        "h": 0.125
+      },
+      "use_cases": [
+        "明信片、小冊子(修邊後為 A6)"
+      ]
+    },
+    {
+      "id": "k1",
+      "category": "tw_46",
+      "local_names": {
+        "zh-TW": {"label":"全紙 · 四六版","aliases":["全紙","四六版全紙","四六全開","台規B版全紙","全開","1K"],"sources":["gainhow"]}
+      },
+      "name": "全開 (1K)",
+      "alias": [
+        "四六版全開",
+        "全紙"
+      ],
+      "width_mm": 787,
+      "height_mm": 1092,
+      "aspect_ratio": "1:1.388",
+      "cut_fraction": "1/1",
+      "cut_grid": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "use_cases": [
+        "全開壁報紙、美術紙原紙"
+      ]
+    },
+    {
+      "id": "k2",
+      "category": "tw_46",
+      "local_names": {
+        "zh-TW": {"label":"半開 · 四六版","aliases":["半開","半開紙","四六對開","對開","2K"],"sources":["cst"]}
+      },
+      "name": "對開 (2K)",
+      "alias": [
+        "半開",
+        "二開"
+      ],
+      "width_mm": 546,
+      "height_mm": 787,
+      "aspect_ratio": "1:1.441",
+      "cut_fraction": "1/2",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.5,
+        "w": 1,
+        "h": 0.5
+      },
+      "use_cases": [
+        "大型海報、水彩畫紙"
+      ]
+    },
+    {
+      "id": "k4",
+      "category": "tw_46",
+      "local_names": {
+        "zh-TW": {"label":"四開 · 常見圖畫紙稱呼","aliases":["四開","四開圖畫紙","4開圖畫紙","4K圖畫紙","4開","4K"],"sources":["art"]}
+      },
+      "name": "4開 (4K)",
+      "alias": [
+        "四開"
+      ],
+      "width_mm": 393,
+      "height_mm": 546,
+      "aspect_ratio": "1:1.389",
+      "cut_fraction": "1/4",
+      "cut_grid": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "use_cases": [
+        "台灣學生美展標準畫紙、海報"
+      ]
+    },
+    {
+      "id": "k8",
+      "category": "tw_46",
+      "local_names": {
+        "zh-TW": {"label":"八開 · 常見圖畫紙稱呼","aliases":["八開","八開圖畫紙","8開圖畫紙","8K圖畫紙","8開","8K"],"sources":["art"]}
+      },
+      "name": "8開 (8K)",
+      "alias": [
+        "八開"
+      ],
+      "width_mm": 273,
+      "height_mm": 393,
+      "aspect_ratio": "1:1.440",
+      "cut_fraction": "1/8",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.25
+      },
+      "use_cases": [
+        "素描本、圖畫紙、台灣學校考卷"
+      ]
+    },
+    {
+      "id": "k16",
+      "category": "tw_46",
+      "local_names": {
+        "zh-TW": {"label":"十六開 · 四六版","aliases":["十六開","四六十六開","16開","16K"],"sources":["taipeiprint"]}
+      },
+      "name": "16開 (16K)",
+      "alias": [
+        "十六開"
+      ],
+      "width_mm": 196,
+      "height_mm": 273,
+      "aspect_ratio": "1:1.393",
+      "cut_fraction": "1/16",
+      "cut_grid": {
+        "x": 0.25,
+        "y": 0,
+        "w": 0.25,
+        "h": 0.25
+      },
+      "use_cases": [
+        "雜誌、講義、筆記本(略大於 B5)"
+      ]
+    },
+    {
+      "id": "k32",
+      "category": "tw_46",
+      "local_names": {
+        "zh-TW": {"label":"三十二開 · 四六版","aliases":["三十二開","四六三十二開","32開","32K"],"sources":["taipeiprint"]}
+      },
+      "name": "32開 (32K)",
+      "alias": [
+        "三十二開"
+      ],
+      "width_mm": 136,
+      "height_mm": 196,
+      "aspect_ratio": "1:1.441",
+      "cut_fraction": "1/32",
+      "cut_grid": {
+        "x": 0,
+        "y": 0.125,
+        "w": 0.25,
+        "h": 0.125
+      },
+      "use_cases": [
+        "台灣一般平裝書籍、小說標準尺寸"
+      ]
+    },
+    {
+      "id": "k64",
+      "category": "tw_46",
+      "local_names": {
+        "zh-TW": {"label":"六十四開 · 四六版","aliases":["六十四開","四六六十四開","64開","64K"],"sources":["taipeiprint"]}
+      },
+      "name": "64開 (64K)",
+      "alias": [
+        "六十四開"
+      ],
+      "width_mm": 98,
+      "height_mm": 136,
+      "aspect_ratio": "1:1.388",
+      "cut_fraction": "1/64",
+      "cut_grid": {
+        "x": 0.125,
+        "y": 0,
+        "w": 0.125,
+        "h": 0.125
+      },
+      "use_cases": [
+        "口袋書、隨身手冊"
+      ]
+    },
+    {
+      "id": "na_letter",
+      "category": "north_america",
+      "name": "Letter",
+      "alias": [
+        "ANSI A",
+        "美規信紙",
+        "8.5x11"
+      ],
+      "width_mm": 215.9,
+      "height_mm": 279.4,
+      "aspect_ratio": "1:1.294",
+      "cut_fraction": null,
+      "cut_grid": null,
+      "use_cases": [
+        "北美標準辦公影印紙(8.5 × 11 inch)"
+      ]
+    },
+    {
+      "id": "na_legal",
+      "category": "north_america",
+      "name": "Legal",
+      "alias": [
+        "美規法律用紙",
+        "8.5x14"
+      ],
+      "width_mm": 215.9,
+      "height_mm": 355.6,
+      "aspect_ratio": "1:1.647",
+      "cut_fraction": null,
+      "cut_grid": null,
+      "use_cases": [
+        "北美法律合約、官方表單(8.5 × 14 inch)"
+      ]
+    },
+    {
+      "id": "na_tabloid",
+      "category": "north_america",
+      "name": "Tabloid / Ledger",
+      "alias": [
+        "ANSI B",
+        "11x17"
+      ],
+      "width_mm": 279.4,
+      "height_mm": 431.8,
+      "aspect_ratio": "1:1.545",
+      "cut_fraction": null,
+      "cut_grid": null,
+      "use_cases": [
+        "小型報紙、設計打樣、大型圖表(11 × 17 inch)"
+      ]
+    },
+    {
+      "id": "na_junior_legal",
+      "category": "north_america",
+      "name": "Junior Legal",
+      "alias": [
+        "5x8"
+      ],
+      "width_mm": 127,
+      "height_mm": 203.2,
+      "aspect_ratio": "1:1.600",
+      "cut_fraction": null,
+      "cut_grid": null,
+      "use_cases": [
+        "記事本、便條本(5 × 8 inch)"
+      ]
+    },
+    {
+      "id": "photo_3r",
+      "category": "photo_standard",
+      "name": "3×5 (3R)",
+      "alias": [
+        "3R",
+        "3x5吋"
+      ],
+      "width_mm": 89,
+      "height_mm": 127,
+      "aspect_ratio": "3:5 (1:1.427)",
+      "recommended_min_mp": 1.6,
+      "use_cases": [
+        "傳統隨身相本、錢包照片"
+      ]
+    },
+    {
+      "id": "photo_4r",
+      "category": "photo_standard",
+      "name": "4×6 (4R)",
+      "alias": [
+        "4R",
+        "4x6吋",
+        "明信片標準"
+      ],
+      "width_mm": 102,
+      "height_mm": 152,
+      "aspect_ratio": "2:3 (1:1.5)",
+      "recommended_min_mp": 2.2,
+      "use_cases": [
+        "最標準生活相片沖洗、單眼相機原生比例"
+      ]
+    },
+    {
+      "id": "photo_4d",
+      "category": "photo_standard",
+      "name": "4D (4.5×6)",
+      "alias": [
+        "4D",
+        "數位比例相片"
+      ],
+      "width_mm": 114,
+      "height_mm": 152,
+      "aspect_ratio": "3:4 (1:1.333)",
+      "recommended_min_mp": 2.4,
+      "use_cases": [
+        "專為手機與一般數位相機 4:3 照片設計，免裁切"
+      ]
+    },
+    {
+      "id": "photo_5r",
+      "category": "photo_standard",
+      "name": "5×7 (5R)",
+      "alias": [
+        "5R",
+        "5x7吋"
+      ],
+      "width_mm": 127,
+      "height_mm": 178,
+      "aspect_ratio": "5:7 (1:1.4)",
+      "recommended_min_mp": 3.2,
+      "use_cases": [
+        "桌上型相框、家庭合照"
+      ]
+    },
+    {
+      "id": "photo_6r",
+      "category": "photo_standard",
+      "name": "6×8 (6R)",
+      "alias": [
+        "6R",
+        "6x8吋"
+      ],
+      "width_mm": 152,
+      "height_mm": 203,
+      "aspect_ratio": "3:4 (1:1.333)",
+      "recommended_min_mp": 4.3,
+      "use_cases": [
+        "紀念相框、畢業紀念冊"
+      ]
+    },
+    {
+      "id": "photo_8r",
+      "category": "photo_standard",
+      "name": "8×10 (8R)",
+      "alias": [
+        "8R",
+        "8x10吋",
+        "六吋大"
+      ],
+      "width_mm": 203,
+      "height_mm": 254,
+      "aspect_ratio": "4:5 (1:1.25)",
+      "recommended_min_mp": 7.2,
+      "use_cases": [
+        "沙龍照、人像寫真、壁掛相框"
+      ]
+    },
+    {
+      "id": "photo_10r",
+      "category": "photo_standard",
+      "name": "10×12 (10R)",
+      "alias": [
+        "10R",
+        "10x12吋"
+      ],
+      "width_mm": 254,
+      "height_mm": 305,
+      "aspect_ratio": "5:6 (1:1.2)",
+      "recommended_min_mp": 10.8,
+      "use_cases": [
+        "婚禮簽名照、工作室展示照"
+      ]
+    },
+    {
+      "id": "photo_12r",
+      "category": "photo_standard",
+      "name": "12×18 (12R)",
+      "alias": [
+        "12R",
+        "12x18吋"
+      ],
+      "width_mm": 305,
+      "height_mm": 457,
+      "aspect_ratio": "2:3 (1:1.5)",
+      "recommended_min_mp": 19.5,
+      "use_cases": [
+        "大型婚紗無框畫、攝影展作品"
+      ]
+    },
+    {
+      "id": "id_1inch",
+      "category": "photo_standard",
+      "name": "1吋證件照",
+      "alias": [
+        "一吋大頭照"
+      ],
+      "width_mm": 28,
+      "height_mm": 35,
+      "aspect_ratio": "4:5",
+      "recommended_min_mp": 0.2,
+      "use_cases": [
+        "駕照、健保卡、學生證、履歷表"
+      ]
+    },
+    {
+      "id": "id_2inch_head",
+      "category": "photo_standard",
+      "name": "2吋大頭照",
+      "alias": [
+        "兩吋大頭照",
+        "身分證/護照規格"
+      ],
+      "width_mm": 35,
+      "height_mm": 45,
+      "aspect_ratio": "7:9",
+      "recommended_min_mp": 0.3,
+      "use_cases": [
+        "台灣身分證、護照、台胞證、各國簽證"
+      ]
+    },
+    {
+      "id": "id_2inch_half",
+      "category": "photo_standard",
+      "name": "2吋半身照",
+      "alias": [
+        "兩吋半身"
+      ],
+      "width_mm": 42,
+      "height_mm": 47,
+      "aspect_ratio": "1:1.12",
+      "recommended_min_mp": 0.3,
+      "use_cases": [
+        "考試報名表、證照考試、社團證件"
+      ]
+    },
+    {
+      "id": "ref_credit_card",
+      "category": "everyday_objects",
+      "name": "標準信用卡 / 悠遊卡",
+      "alias": [
+        "ID-1",
+        "名片(近似)"
+      ],
+      "width_mm": 53.98,
+      "height_mm": 85.6,
+      "aspect_ratio": "1:1.586",
+      "use_cases": [
+        "生活比例尺參照物"
+      ]
+    },
+    {
+      "id": "ref_iphone",
+      "category": "everyday_objects",
+      "name": "6.1吋智慧型手機",
+      "alias": [
+        "iPhone 標準尺寸"
+      ],
+      "width_mm": 71.5,
+      "height_mm": 146.7,
+      "aspect_ratio": "1:2.05",
+      "use_cases": [
+        "生活比例尺參照物"
+      ]
+    },
+    {
+      "id": "ref_laptop_13",
+      "category": "everyday_objects",
+      "name": "13吋筆記型電腦",
+      "alias": [
+        "MacBook Air 13"
+      ],
+      "width_mm": 215,
+      "height_mm": 304.1,
+      "aspect_ratio": "1:1.414",
+      "use_cases": [
+        "生活比例尺參照物 (體積幾乎等同 A4)"
+      ]
+    }
+  ]
+}
