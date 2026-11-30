@@ -1,6 +1,8 @@
 # 紙尺 PaperScale
 
 > 一眼看懂紙張與相片大小：互動式紙張、相片尺寸與 DPI 像素換算器。
+>
+> 線上使用：https://paperscale.stack-base.com/
 
 ![紙尺 PaperScale：A3 紙張切成 A4 到 A8 的尺寸示意](src/assets/og-image.png)
 
@@ -96,11 +98,11 @@ paperscale/
 
 任何靜態主機都能部署本專案，例如 GitHub Pages、Cloudflare Pages 或 Vercel，直接以專案根目錄作為網站根目錄即可。
 
-上線前，**請把所有 `https://paperscale.example` 換成正式網域**。canonical、Open Graph、結構化資料（JSON-LD）、robots.txt 與 sitemap.xml 都必須使用絕對網址：
+正式網址為 **https://paperscale.stack-base.com/**。canonical、Open Graph、結構化資料（JSON-LD）、robots.txt 與 sitemap.xml 都使用這個絕對網址。日後若要更換網域，請一併修改這幾個檔案：
 
 ```bash
-grep -rl "paperscale.example" index.html knowledge.html robots.txt sitemap.xml \
-  | xargs sed -i 's#https://paperscale.example#https://你的網域#g'
+grep -rl "paperscale.stack-base.com" index.html knowledge.html robots.txt sitemap.xml \
+  | xargs sed -i "s#https://paperscale.stack-base.com#https://新網域#g"
 ```
 
 目前已完成的 SEO 項目：

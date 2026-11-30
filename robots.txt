@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /docs/
 
-Sitemap: https://paperscale.example/sitemap.xml
+Sitemap: https://paperscale.stack-base.com/sitemap.xml
