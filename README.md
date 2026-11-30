@@ -67,7 +67,7 @@ paperscale/
 ├── knowledge.html        # 圖解知識庫
 ├── robots.txt
 ├── sitemap.xml
-├── docs/                 # 企劃與 UI/UX 規格文件
+├── CNAME                 # GitHub Pages 自訂網域
 └── src/
     ├── assets/           # Logo、OG 分享圖（SVG 原檔與 PNG）
     ├── css/              # styles.css、knowledge.css
@@ -79,8 +79,6 @@ paperscale/
         ├── knowledge.js  # 知識庫進入點
         └── guide-*.js    # 知識庫各專題內容與插圖
 ```
-
-完整的設計與互動規格請見 [docs/PaperScale-UI-UX-Spec.md](docs/PaperScale-UI-UX-Spec.md)。
 
 ## 部署與 SEO 設定
 
