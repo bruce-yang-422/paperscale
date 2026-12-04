@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 200">
+  <style>
+    :root { --ink:#244463; --canvas:#edf5fa; --label:#193753; --panel:#f9fcff; --border:#c9dce9; --sheet:#f0f7fd; --sheet-line:#3a6b92; --accent:#c8eee7; --accent-line:#238378; --inset:#f7fffd; --detail:#5484a4; --fill:#d9ebf8; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#a7c9e8; --canvas:#142231; --label:#edf6ff; --panel:#1b2d40; --border:#3d566e; --sheet:#243e57; --sheet-line:#82b2d9; --accent:#214b4b; --accent-line:#78d4c4; --inset:#1a323b; --detail:#91b9d8; --fill:#29455d; } }
+    svg{color:var(--ink);background:var(--canvas);font-family:system-ui,"Noto Sans TC",sans-serif}text{fill:var(--label);font-weight:650;letter-spacing:.1px}rect,path,circle{stroke-linecap:round;stroke-linejoin:round}.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}.sheet{fill:var(--sheet);stroke:var(--sheet-line)}.accent{fill:var(--accent);stroke:var(--accent-line)}.inset{fill:var(--inset);stroke:var(--accent-line)}.detail{fill:none;stroke:var(--detail);stroke-width:1.25}.connector{fill:none;stroke:var(--detail);stroke-width:1.5}rect,path{stroke:currentColor;stroke-width:1.5}path{fill:none}text{fill:currentColor;text-anchor:middle;font-size:16px}
+  </style>
+<title id="standards-figure-2">用巢狀框線區分進紙、印刷範圍、出血和裁切線</title>
+<rect x="25" y="14" width="219" height="174" rx="6" fill="none"/>
+<rect x="40" y="28" width="189" height="146" fill="none" stroke-dasharray="6 4"/>
+<rect x="80" y="46" width="111" height="108" fill="var(--fill)"/>
+<rect x="90" y="56" width="91" height="88" fill="none"/>
+<path d="M244 19h39M229 37h54M191 57h92M181 128h102"/>
+<text x="292" y="24" style="text-anchor:start">母紙／進紙外緣</text>
+<text x="292" y="42" style="text-anchor:start">印刷範圍</text>
+<text x="292" y="62" style="text-anchor:start">含出血範圍</text>
+<text x="292" y="133" style="text-anchor:start">成品裁切線</text>
+        </svg>

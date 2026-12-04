@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 377 163">
+  <style>
+    :root { --ink:#244463; --canvas:#edf5fa; --label:#193753; --panel:#f9fcff; --border:#c9dce9; --sheet:#f0f7fd; --sheet-line:#3a6b92; --accent:#c8eee7; --accent-line:#238378; --inset:#f7fffd; --detail:#5484a4; --fill:#d9ebf8; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#a7c9e8; --canvas:#142231; --label:#edf6ff; --panel:#1b2d40; --border:#3d566e; --sheet:#243e57; --sheet-line:#82b2d9; --accent:#214b4b; --accent-line:#78d4c4; --inset:#1a323b; --detail:#91b9d8; --fill:#29455d; } }
+    svg{color:var(--ink);background:var(--canvas);font-family:system-ui,"Noto Sans TC",sans-serif}text{fill:var(--label);font-weight:650;letter-spacing:.1px}rect,path,circle{stroke-linecap:round;stroke-linejoin:round}.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}.sheet{fill:var(--sheet);stroke:var(--sheet-line)}.accent{fill:var(--accent);stroke:var(--accent-line)}.inset{fill:var(--inset);stroke:var(--accent-line)}.detail{fill:none;stroke:var(--detail);stroke-width:1.25}.connector{fill:none;stroke:var(--detail);stroke-width:1.5}g[stroke] &gt; rect:not([fill]):not([class]){fill:var(--fill)}g[stroke] &gt; path:not([class]):not([stroke]){stroke:var(--detail)}
+  </style>
+  <rect class="panel" x="9" y="8" width="152" height="148" rx="12"/>
+  <rect class="panel" x="216" y="8" width="152" height="148" rx="12"/>
+  <path class="connector" d="M174 77h26m-6-6 6 6-6 6"/>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="52" y="44" width="66" height="40"/>
+<rect x="226" y="24" width="132" height="80"/>
+<path d="M85 44v40 M292 24v80"/>
+</g>
+<g fill="currentColor" text-anchor="middle" font-size="12">
+<text x="85" y="150" style="font-size:12px">4 in · 300 PPI</text>
+<text x="292" y="150" style="font-size:12px">8 in · 150 PPI</text>
+</g>
+    </svg>

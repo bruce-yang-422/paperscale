@@ -62,7 +62,7 @@
   </script>
   <link rel="icon" type="image/svg+xml" href="src/assets/paperscale-logo.svg">
   <link rel="stylesheet" href="src/css/styles.css">
-  <link rel="stylesheet" href="src/css/knowledge.css">
+  <link rel="stylesheet" href="src/css/knowledge.css?v=4">
   <script src="src/js/theme.js"></script>
 </head>
 <body>
@@ -83,7 +83,9 @@
   </header>
   <main class="guide">
     <h1 data-i18n="knowledge">圖解知識庫</h1>
-    <nav class="guide-nav" id="guideNav"></nav>
+    <nav class="guide-nav" id="guideNav">
+      <a href="#paper-standards" lang="zh-Hant"><strong>紙張規格與印刷實務</strong><span>比對 ISO、JIS、台灣開數與相片裁切。</span></a>
+    </nav>
     <div id="dpi" class="guide-topic">
     <section class="dpi-lab" aria-labelledby="dpiLabTitle">
       <h2 id="dpiLabTitle" data-dpi-text="lab">同一張圖，可以印多大？</h2>
@@ -102,6 +104,9 @@
     </section>
     <section aria-labelledby="dpiMeaning">
       <h2 id="dpiMeaning" data-dpi-text="title">印刷廠說「要 300 DPI」，是什麼意思？</h2>
+      <figure class="standards-figure">
+        <img src="src/assets/infographics/dpi-photo-pixels.svg" alt="4 × 6 in × 300 PPI = 1200 × 1800 px" loading="lazy">
+      </figure>
       <p data-dpi-text="answer">先確定要印多寬、多高。把成品的寬和高各換成英吋，再各乘以 300，就知道原圖至少要有多少像素。只把 800 × 600 px 的檔案標成 300 DPI，像素仍然只有 800 × 600。</p>
       <p data-dpi-text="terms">PPI 是影像每英吋有多少像素，DPI 是印表設備每英吋能印多少點。印刷廠說圖片「要 300 DPI」，通常是要求圖片放進版面後，成品尺寸下有約 300 PPI。</p>
       <details class="dpi-terminology" open>
@@ -130,6 +135,78 @@
       <p id="cropExample"></p>
       <p id="dpiFormula"></p>
       <p class="guide-example">A4 · 210 × 297 mm · 300 DPI ≈ 2480 × 3508 px</p>
+    </section>
+    <section id="paper-standards" class="guide-topic" lang="zh-Hant" aria-labelledby="paperStandardsTitle">
+      <h2 id="paperStandardsTitle">紙張規格與印刷實務</h2>
+
+      <h3>從 DIN 476 到 ISO 216</h3>
+      <figure class="standards-figure">
+        <img src="src/assets/infographics/a3-to-a4.svg" alt="A3 對半裁切成兩張 A4" loading="lazy">
+        <figcaption>沿 A3 長邊的中點裁切，得到兩張可旋轉使用的 A4。</figcaption>
+      </figure>
+      <p>德國 DIN 在 1922 年發布 DIN 476。A 系列以理論面積 1 m² 的 A0 為起點，長邊約為短邊的 √2 倍。沿長邊的中點對半裁切後，紙張轉向 90 度仍維持近似比例。因此 A3 縮成 A4，每一邊約縮至 70.7%。ISO 216 規範書寫紙及部分印刷品的 A、B 系列成品尺寸。</p>
+      <p class="dpi-sources"><a href="https://www.din.de/de/din-und-seine-partner/presse/mitteilungen/herzlichen-glueckwunsch-a4--878664">DIN 476 百年沿革</a><a href="https://www.iso.org/standard/36631.html">ISO 216:2007</a></p>
+
+      <h3>兩種 B5、台灣 16K 與北美 Letter</h3>
+      <figure class="standards-figure">
+        <img src="src/assets/infographics/b5-and-16k.svg" alt="三種開本按相同比例並排" loading="lazy">
+        <figcaption>三張紙以相同圖示比例和底線排列，標示單位為 mm。</figcaption>
+      </figure>
+      <div class="standards-table-wrap" role="region" aria-label="常見成品尺寸對照" tabindex="0">
+        <table class="standards-table">
+          <caption>常見成品尺寸（短邊 × 長邊）</caption>
+          <thead><tr><th scope="col">規格</th><th scope="col">尺寸（mm）</th><th scope="col">選用時注意</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A4</th><td>210 × 297</td><td>比 Letter 窄 5.9 mm、高 17.6 mm。</td></tr>
+            <tr><th scope="row">US Letter</th><td>215.9 × 279.4</td><td>原規格為 8.5 × 11 英吋。</td></tr>
+            <tr><th scope="row">ISO B5</th><td>176 × 250</td><td>印表機選單可能標示 B5 (ISO)。</td></tr>
+            <tr><th scope="row">JIS B5</th><td>182 × 257</td><td>比 ISO B5 寬 6 mm、高 7 mm。</td></tr>
+            <tr><th scope="row">四六版 16 開</th><td>190 × 260</td><td>台灣出版規格範例。下單時請確認成品毫米數。</td></tr>
+            <tr><th scope="row">菊版 16 開</th><td>150 × 210</td><td>台灣出版規格範例。與 A5 的 148 × 210 mm 相近。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>「16 開」描述母紙的分割方式。同樣是 16 開，換成另一種母紙，成品就可能不同。工程圖則可依專案指定的 ASME Y14.1 選用公制或英吋制圖紙。</p>
+      <p class="dpi-sources"><a href="https://webdesk.jsa.or.jp/books/W11M0090/?bunsyo_id=JIS+P+0138%3A1998">日本規格協會 JIS P 0138</a><a href="https://manuals.ricoh.com/pps/download/pdf/ipds_tech_ref.pdf#page=72">Ricoh 尺寸對照</a><a href="https://www.bsmi.gov.tw/wSite/public/Data/f1461662037175.pdf#page=3">標準檢驗局出版品規格範例</a><a href="https://www.asme.org/codes-standards/find-codes-standards/drawing-sheet-size-and-format">ASME Y14.1</a></p>
+
+      <h3>成品、出血與印刷機進紙是三種尺寸</h3>
+      <figure class="standards-figure">
+        <img src="src/assets/infographics/print-sheet-boundaries.svg" alt="用巢狀框線區分進紙、印刷範圍、出血和裁切線" loading="lazy">
+        <figcaption>由外往內依序是母紙、印刷範圍、含出血的版面與成品。框線間距為示意。</figcaption>
+      </figure>
+      <p>成品尺寸量的是裁完後的紙邊。出血讓背景延伸到裁切線外，避免裁切稍有偏移就露出白邊。例如 A4 若經印刷廠指定四邊各留 3 mm，含出血範圍就是 216 × 303 mm。ISO 217 則另規範預留裁修空間的未裁切紙張。</p>
+      <p>估算一張母紙能排幾份時，還要考慮印刷機的最大印刷面積。以 Komori GL-740+C 為例，最大進紙為 720 × 1,030 mm，有效印刷面積上限為 710 × 1,020 mm。實際拼版還要和印刷廠確認紙紋、出血與裁切配置。</p>
+      <p class="dpi-sources"><a href="https://www.iso.org/standard/63056.html">ISO 217:2013</a><a href="https://helpx.adobe.com/indesign/desktop/print/page-set-up-and-printer-marks/print-bleed-and-slug-areas.html">Adobe InDesign 出血說明</a><a href="https://www.komori.com/en/na/information/news/assets/pdf/press190228_en.pdf#page=4">Komori 機型規格</a></p>
+
+      <h3>同一張手機照片，滿版會裁掉多少？</h3>
+      <figure class="standards-figure">
+        <img src="src/assets/infographics/photo-crop.svg" alt="同一張 4:3 照片印 4×6 與 5×7 的裁切比較" loading="lazy">
+        <figcaption>虛線框是原始照片，填色區是置中滿版後保留的畫面。</figcaption>
+      </figure>
+      <p>以等比例填滿、超出紙面即裁去的理想情況計算，4:3 照片印在 4 × 6 英吋相紙上會裁去約 11.1% 的畫面面積，改印 5 × 7 英吋則約為 4.8%。16:9 照片印成 4 × 6 英吋時約裁去 15.6%。無邊界模式可能額外放大影像，送印前請看裁切預覽。要保留完整構圖，可選擇等比置入並接受留白。</p>
+      <p>ISO 1008:2025 規範的是含鹵化銀的未處理相紙，包括標稱尺寸、裁切公差與包裝標示。選購噴墨相紙時，可依印表機手冊核對支援的紙材、尺寸與無邊界設定。</p>
+      <p class="dpi-sources"><a href="https://www.iso.org/standard/89446.html">ISO 1008:2025</a><a href="https://ij.manual.canon/ij/webmanual/CanonPrintAssistant/EN/CPA/cpa-borderless.html">Canon 無邊界列印說明</a></p>
+      <h4>臨時要印照片？萊爾富與全家相片沖印</h4>
+      <p class="guide-example"><strong>已有合規照片時，省錢做法是自己排版。</strong>先把多張證件照按實際尺寸排在同一張 4 × 6 英吋 JPG，拿到機台選一般相片沖印，只印一張再自行裁切。</p>
+      <p>到萊爾富沖印時，先開啟官方「門市查詢」，選擇縣市及區域，再勾選「相片沖洗機」並按「搜尋」。全家的沖印方式可參考官網「相片立可得」服務頁。若需要現場拍證件照，出門前先向門市確認機台是否支援拍攝。</p>
+      <ul>
+        <li><strong>洗一般照片</strong>：準備照片檔，在機台選擇「照片沖印」和所需尺寸。預覽時確認人物和要保留的畫面有沒有被切到。</li>
+        <li><strong>沖印自己排好的證件照</strong>：用台灣證件照 DIY 下載 4 × 6 英吋 JPG，選 4 × 6 相紙。有縮放選項時選「原始尺寸／100%」，關閉自動放大或滿版裁切。若機台沒有比例選項，先看預覽並試印一張。裁切前用尺量成品上的單張照片，確認符合申辦機關要求。</li>
+        <li><strong>需要現場拍證件照</strong>：使用支援「證件快照」的機台，依申辦用途選擇規格。確認背景、頭部位置和照片尺寸後再付款。</li>
+      </ul>
+      <div class="photo-tool-actions">
+        <a class="photo-tool-action" href="https://idphoto.stack-base.com/">製作 4 × 6 證件照排版</a>
+        <a class="photo-tool-action" href="https://www.hilife.com.tw/filter">查詢萊爾富相片沖洗機門市</a>
+      </div>
+      <p class="dpi-sources"><a href="https://www.hilife.com.tw/page/detail-activity/46/c000147/service">萊爾富 Hi 立即沖印說明</a><a href="https://www.family.com.tw/Marketing/zh/Convenience/Photoprint">全家相片立可得服務說明</a></p>
+
+      <h3>如何讀懂紙張市場統計？</h3>
+      <figure class="standards-figure">
+        <img src="src/assets/infographics/cepi-paper-production.svg" alt="Cepi 2023 與 2024 印刷與書寫紙產量比較" loading="lazy">
+        <figcaption>兩年用同一紙種與零起點刻度比較。2025 年的圖文用紙變化率採用另一個分類。</figcaption>
+      </figure>
+      <p>歐洲造紙工業聯合會（Cepi）的會員國統計顯示，印刷與書寫紙產量從 2023 年的 1,394.9 萬公噸回升至 2024 年的 1,463.3 萬公噸，增加 4.9%。2025 年統計中，包含新聞紙在內的較廣義圖文用紙類別產量則年減 7.3%。兩組數字涵蓋的紙種不同，引用時要一併標示年份、紙種與統計範圍。要比較 A4 與 Letter 的使用率，需要按成品尺寸統計的資料。</p>
+      <p class="dpi-sources"><a href="https://www.cepi.org/wp-content/uploads/2025/07/Cepi-2024-Key-Statistics.pdf#page=15">Cepi 2024 統計表</a><a href="https://www.cepi.org/press-release-a-slow-drift-new-statistics-report-shows-why-europes-paper-industry-needs-attention-now/">Cepi 2025 統計摘要</a></p>
     </section>
     <section id="faq" class="guide-topic">
       <h2 id="faqTitle">常見問題</h2>

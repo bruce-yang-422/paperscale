@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 208">
+  <style>
+    :root { --ink:#244463; --canvas:#edf5fa; --label:#193753; --panel:#f9fcff; --border:#c9dce9; --sheet:#f0f7fd; --sheet-line:#3a6b92; --accent:#c8eee7; --accent-line:#238378; --inset:#f7fffd; --detail:#5484a4; --fill:#d9ebf8; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#a7c9e8; --canvas:#142231; --label:#edf6ff; --panel:#1b2d40; --border:#3d566e; --sheet:#243e57; --sheet-line:#82b2d9; --accent:#214b4b; --accent-line:#78d4c4; --inset:#1a323b; --detail:#91b9d8; --fill:#29455d; } }
+    svg{color:var(--ink);background:var(--canvas);font-family:system-ui,"Noto Sans TC",sans-serif}text{fill:var(--label);font-weight:650;letter-spacing:.1px}rect,path,circle{stroke-linecap:round;stroke-linejoin:round}.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}.sheet{fill:var(--sheet);stroke:var(--sheet-line)}.accent{fill:var(--accent);stroke:var(--accent-line)}.inset{fill:var(--inset);stroke:var(--accent-line)}.detail{fill:none;stroke:var(--detail);stroke-width:1.25}.connector{fill:none;stroke:var(--detail);stroke-width:1.5}text{font-size:17px}.diagram-number text{font-size:32px;font-weight:700}
+  </style>
+<rect x="45" y="15" width="146" height="178" rx="4" fill="var(--fill)" stroke="currentColor" stroke-width="1.5"/>
+<rect fill="none" stroke="currentColor" stroke-width="1.5" x="57" y="27" width="122" height="154"/>
+<rect fill="none" stroke="currentColor" stroke-width="1.5" x="74" y="46" width="88" height="116" stroke-dasharray="5 4"/>
+<path fill="none" stroke="currentColor" stroke-width="1.5" d="M191 22h50 M179 74h62 M162 125h79"/>
+<text fill="currentColor" x="252" y="27">216 × 303 mm · 含出血</text>
+<text fill="currentColor" x="252" y="79">210 × 297 mm · 裁切線</text>
+<text fill="currentColor" x="252" y="130">文字安全範圍</text>
+<text fill="currentColor" x="252" y="179">邊距放大示意</text></svg>

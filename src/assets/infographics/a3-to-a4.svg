@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 200">
+  <style>
+    :root { --ink:#244463; --canvas:#edf5fa; --label:#193753; --panel:#f9fcff; --border:#c9dce9; --sheet:#f0f7fd; --sheet-line:#3a6b92; --accent:#c8eee7; --accent-line:#238378; --inset:#f7fffd; --detail:#5484a4; --fill:#d9ebf8; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#a7c9e8; --canvas:#142231; --label:#edf6ff; --panel:#1b2d40; --border:#3d566e; --sheet:#243e57; --sheet-line:#82b2d9; --accent:#214b4b; --accent-line:#78d4c4; --inset:#1a323b; --detail:#91b9d8; --fill:#29455d; } }
+    svg{color:var(--ink);background:var(--canvas);font-family:system-ui,"Noto Sans TC",sans-serif}text{fill:var(--label);font-weight:650;letter-spacing:.1px}rect,path,circle{stroke-linecap:round;stroke-linejoin:round}.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}.sheet{fill:var(--sheet);stroke:var(--sheet-line)}.accent{fill:var(--accent);stroke:var(--accent-line)}.inset{fill:var(--inset);stroke:var(--accent-line)}.detail{fill:none;stroke:var(--detail);stroke-width:1.25}.connector{fill:none;stroke:var(--detail);stroke-width:1.5}rect,path{stroke:currentColor;stroke-width:1.5}path{fill:none}text{fill:currentColor;text-anchor:middle;font-size:16px}
+  </style>
+<title id="standards-figure-0">A3 對半裁切成兩張 A4</title>
+<rect x="48" y="24" width="196" height="138" fill="var(--fill)" />
+<path d="M146 24v138" stroke-dasharray="6 5"/>
+<text x="97" y="98">A4</text>
+<text x="195" y="98">A4</text>
+<text x="146" y="186">A3 · 420 × 297 mm</text>
+<path d="M268 91h61l-8-8m8 8-8 8"/>
+<rect x="356" y="24" width="98" height="138" fill="var(--fill)"/>
+<text x="405" y="98">A4</text>
+<text x="405" y="186">210 × 297 mm</text>
+        </svg>

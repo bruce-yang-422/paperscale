@@ -1,8 +1,9 @@
 import { $, $$, state } from './model.js';
 import { t } from './i18n.js';
 import { guideTopicCopy } from './guide-topic-locales.js';
-import { printTopics, printTopicCopy } from './guide-print-topics.js';
+import { printTopics, printTopicCopy, printTopicIllustration } from './guide-print-topics.js';
 import { renderScenes } from './guide-scenes.js';
+import { faqIllustration } from './guide-faq-illustrations.js';
 
 const chinese = {
   back: '返回尺寸工具', nav: ['紙張規格', '相片與列印', '常見問題'],
@@ -87,7 +88,7 @@ for (const [index, [section, title, zhDescription, enDescription]] of topicCards
 }
 
 const faqLink = $('#guideNav a[href="#faq"]');
-for (const [index, { id, source, localSource, diagram }] of printTopics.entries()) {
+for (const [index, { id, source, localSource }] of printTopics.entries()) {
   const { title, description, body, bodyLanguage } = printTopicCopy(state.lang, index);
   const link = document.createElement('a');
   link.href = `#${id}`;
@@ -106,13 +107,8 @@ for (const [index, { id, source, localSource, diagram }] of printTopics.entries(
   heading.id = `${id}-title`;
   heading.textContent = title;
   const visual = document.createElement('div');
-  visual.className = `print-topic-diagram ${id}-diagram`;
-  visual.setAttribute('aria-hidden', 'true');
-  for (const value of diagram) {
-    const cell = document.createElement('span');
-    cell.textContent = value;
-    visual.append(cell);
-  }
+  visual.className = 'print-topic-diagram';
+  visual.append(printTopicIllustration(id, state.lang));
   const explanation = document.createElement('p');
   explanation.lang = bodyLanguage;
   explanation.textContent = body;
@@ -156,12 +152,12 @@ for (const [id, value] of Object.entries({
 }
 
 $('#faqList').lang = contentLanguage;
-for (const [question, answer] of content.faq) {
+for (const [index, [question, answer]] of content.faq.entries()) {
   const item = document.createElement('details');
   const summary = document.createElement('summary');
   const paragraph = document.createElement('p');
   summary.textContent = question;
   paragraph.textContent = answer;
-  item.append(summary, paragraph);
+  item.append(summary, paragraph, faqIllustration(index + 4, state.lang));
   $('#faqList').append(item);
 }

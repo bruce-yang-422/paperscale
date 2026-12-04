@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 200">
+  <style>
+    :root { --ink:#244463; --canvas:#edf5fa; --label:#193753; --panel:#f9fcff; --border:#c9dce9; --sheet:#f0f7fd; --sheet-line:#3a6b92; --accent:#c8eee7; --accent-line:#238378; --inset:#f7fffd; --detail:#5484a4; --fill:#d9ebf8; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#a7c9e8; --canvas:#142231; --label:#edf6ff; --panel:#1b2d40; --border:#3d566e; --sheet:#243e57; --sheet-line:#82b2d9; --accent:#214b4b; --accent-line:#78d4c4; --inset:#1a323b; --detail:#91b9d8; --fill:#29455d; } }
+    svg{color:var(--ink);background:var(--canvas);font-family:system-ui,"Noto Sans TC",sans-serif}text{fill:var(--label);font-weight:650;letter-spacing:.1px}rect,path,circle{stroke-linecap:round;stroke-linejoin:round}.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}.sheet{fill:var(--sheet);stroke:var(--sheet-line)}.accent{fill:var(--accent);stroke:var(--accent-line)}.inset{fill:var(--inset);stroke:var(--accent-line)}.detail{fill:none;stroke:var(--detail);stroke-width:1.25}.connector{fill:none;stroke:var(--detail);stroke-width:1.5}rect,path{stroke:currentColor;stroke-width:1.5}path{fill:none}text{fill:currentColor;text-anchor:middle;font-size:16px}
+  </style>
+<title id="standards-figure-4">Cepi 2023 與 2024 印刷與書寫紙產量比較</title>
+<text x="256" y="27">印刷與書寫紙產量（萬公噸）</text>
+<text x="60" y="78">2023</text>
+<rect x="100" y="59" width="251.08" height="27" fill="var(--fill)"/>
+<text x="415" y="78">1,394.9</text>
+<text x="60" y="125">2024</text>
+<rect x="100" y="106" width="263.99" height="27" fill="var(--fill)"/>
+<text x="415" y="125">1,463.3</text>
+<path d="M100 151h288m-288 0v7m144-7v7m144-7v7"/>
+<text x="100" y="179">0</text>
+<text x="244" y="179">800</text>
+<text x="388" y="179">1,600</text>
+        </svg>

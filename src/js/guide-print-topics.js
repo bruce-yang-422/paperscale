@@ -3,26 +3,31 @@ export const printTopics = [
     id: 'bleed',
     source: 'https://helpx.adobe.com/indesign/desktop/save-export-and-publish/save-and-export/adobe-pdf-export-options.html',
     localSource: ['永豐雲印刷 IYouHe', 'https://iyouhe.ppnet.tw/questions/8'],
-    diagram: ['216 × 303 mm', '210 × 297 mm', 'A4'],
   },
   {
     id: 'print-scale',
     source: 'https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html',
-    diagram: ['PDF', '100%', '210 mm → 210 mm'],
   },
   {
     id: 'print-pdf',
     source: 'https://helpx.adobe.com/be_en/indesign/desktop/print/print-production-and-file-creation/produce-print-ready-pdf-files.html',
     localSource: ['蘋果印刷', 'https://apple-print.com.tw/printing-precautions/'],
-    diagram: ['PDF', 'PDF/X-4', 'RGB / CMYK'],
   },
   {
     id: 'booklet',
     source: 'https://helpx.adobe.com/indesign/desktop/print/print-booklets/booklet-types.html',
     localSource: ['健豪印刷', 'https://gainhow.tw/Home/faq?b=a03&c=faqcolor_3'],
-    diagram: ['4 | 1', '2 | 3'],
   },
 ];
+
+export function printTopicIllustration(id, language) {
+  const image = document.createElement('img');
+  const locale = language === 'zh-Hant' ? 'zh-Hant' : 'en';
+  image.src = `src/assets/infographics/${id}-${locale}.svg`;
+  image.alt = '';
+  image.loading = 'lazy';
+  return image;
+}
 
 const printCopy = {
   'zh-Hant': [

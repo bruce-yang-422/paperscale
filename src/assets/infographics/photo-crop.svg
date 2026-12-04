@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 200">
+  <style>
+    :root { --ink:#244463; --canvas:#edf5fa; --label:#193753; --panel:#f9fcff; --border:#c9dce9; --sheet:#f0f7fd; --sheet-line:#3a6b92; --accent:#c8eee7; --accent-line:#238378; --inset:#f7fffd; --detail:#5484a4; --fill:#d9ebf8; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#a7c9e8; --canvas:#142231; --label:#edf6ff; --panel:#1b2d40; --border:#3d566e; --sheet:#243e57; --sheet-line:#82b2d9; --accent:#214b4b; --accent-line:#78d4c4; --inset:#1a323b; --detail:#91b9d8; --fill:#29455d; } }
+    svg{color:var(--ink);background:var(--canvas);font-family:system-ui,"Noto Sans TC",sans-serif}text{fill:var(--label);font-weight:650;letter-spacing:.1px}rect,path,circle{stroke-linecap:round;stroke-linejoin:round}.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}.sheet{fill:var(--sheet);stroke:var(--sheet-line)}.accent{fill:var(--accent);stroke:var(--accent-line)}.inset{fill:var(--inset);stroke:var(--accent-line)}.detail{fill:none;stroke:var(--detail);stroke-width:1.25}.connector{fill:none;stroke:var(--detail);stroke-width:1.5}rect,path{stroke:currentColor;stroke-width:1.5}path{fill:none}text{fill:currentColor;text-anchor:middle;font-size:16px}
+  </style>
+<title id="standards-figure-3">同一張 4:3 照片印 4×6 與 5×7 的裁切比較</title>
+<rect x="42" y="19" width="168" height="126" fill="none" stroke-dasharray="5 3"/>
+<rect x="42" y="26" width="168" height="112" fill="var(--fill)"/>
+<text x="126" y="88">4 × 6 英吋</text>
+<text x="126" y="175">裁去約 11.1%</text>
+<rect x="302" y="19" width="168" height="126" fill="none" stroke-dasharray="5 3"/>
+<rect x="302" y="22" width="168" height="120" fill="var(--fill)"/>
+<text x="386" y="88">5 × 7 英吋</text>
+<text x="386" y="175">裁去約 4.8%</text>
+        </svg>

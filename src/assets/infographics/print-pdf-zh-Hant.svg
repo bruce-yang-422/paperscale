@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 208">
+  <style>
+    :root { --ink:#244463; --canvas:#edf5fa; --label:#193753; --panel:#f9fcff; --border:#c9dce9; --sheet:#f0f7fd; --sheet-line:#3a6b92; --accent:#c8eee7; --accent-line:#238378; --inset:#f7fffd; --detail:#5484a4; --fill:#d9ebf8; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#a7c9e8; --canvas:#142231; --label:#edf6ff; --panel:#1b2d40; --border:#3d566e; --sheet:#243e57; --sheet-line:#82b2d9; --accent:#214b4b; --accent-line:#78d4c4; --inset:#1a323b; --detail:#91b9d8; --fill:#29455d; } }
+    svg{color:var(--ink);background:var(--canvas);font-family:system-ui,"Noto Sans TC",sans-serif}text{fill:var(--label);font-weight:650;letter-spacing:.1px}rect,path,circle{stroke-linecap:round;stroke-linejoin:round}.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}.sheet{fill:var(--sheet);stroke:var(--sheet-line)}.accent{fill:var(--accent);stroke:var(--accent-line)}.inset{fill:var(--inset);stroke:var(--accent-line)}.detail{fill:none;stroke:var(--detail);stroke-width:1.25}.connector{fill:none;stroke:var(--detail);stroke-width:1.5}text{font-size:17px}.diagram-number text{font-size:32px;font-weight:700}
+  </style>
+<rect x="18" y="54" width="152" height="96" rx="8" fill="var(--fill)" stroke="currentColor" stroke-width="1.5"/>
+<rect x="198" y="54" width="152" height="96" rx="8" fill="var(--fill)" stroke="currentColor" stroke-width="1.5"/>
+<rect x="378" y="54" width="152" height="96" rx="8" fill="var(--fill)" stroke="currentColor" stroke-width="1.5"/>
+<path fill="none" stroke="currentColor" stroke-width="1.5" d="M175 102h17l-5-5m5 5-5 5 M355 102h17l-5-5m5 5-5 5"/>
+<text fill="currentColor" x="94" y="89" text-anchor="middle">確認店家規格</text>
+<text fill="currentColor" x="94" y="120" text-anchor="middle">PDF/X-4? ICC?</text>
+<text fill="currentColor" x="274" y="89" text-anchor="middle">匯出並開啟</text>
+<text fill="currentColor" x="274" y="120" text-anchor="middle">PDF</text>
+<text fill="currentColor" x="454" y="89" text-anchor="middle">核對檔案</text>
+<text fill="currentColor" x="454" y="120" text-anchor="middle">尺寸・出血・字型</text></svg>

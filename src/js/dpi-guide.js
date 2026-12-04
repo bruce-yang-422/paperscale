@@ -1,5 +1,6 @@
 import { $, $$, state, fmt } from './model.js';
 import { dpiCopy, dpiMyths } from './guide-dpi-locales.js';
+import { faqIllustration } from './guide-faq-illustrations.js';
 
 const chinese = state.lang === 'zh-Hant';
 const english = {
@@ -61,12 +62,12 @@ const myths = chinese ? [
   ['Is a 300 PPI image still 300 PPI after scaling it to 200% in a layout?', 'Doubling both dimensions halves the effective resolution, from 300 to 150 PPI.']
 ];
 
-for (const [question, answer] of [...(dpiMyths(state.lang) || myths)].reverse()) {
+for (const [index, [question, answer]] of [...(dpiMyths(state.lang) || myths).entries()].reverse()) {
   const item = document.createElement('details');
   const summary = document.createElement('summary');
   const body = document.createElement('p');
   summary.textContent = question;
   body.textContent = answer;
-  item.append(summary, body);
+  item.append(summary, body, faqIllustration(index, state.lang));
   $('#faqList').prepend(item);
 }

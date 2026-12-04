@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 208">
+  <style>
+    :root { --ink:#244463; --canvas:#edf5fa; --label:#193753; --panel:#f9fcff; --border:#c9dce9; --sheet:#f0f7fd; --sheet-line:#3a6b92; --accent:#c8eee7; --accent-line:#238378; --inset:#f7fffd; --detail:#5484a4; --fill:#d9ebf8; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#a7c9e8; --canvas:#142231; --label:#edf6ff; --panel:#1b2d40; --border:#3d566e; --sheet:#243e57; --sheet-line:#82b2d9; --accent:#214b4b; --accent-line:#78d4c4; --inset:#1a323b; --detail:#91b9d8; --fill:#29455d; } }
+    svg{color:var(--ink);background:var(--canvas);font-family:system-ui,"Noto Sans TC",sans-serif}text{fill:var(--label);font-weight:650;letter-spacing:.1px}rect,path,circle{stroke-linecap:round;stroke-linejoin:round}.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}.sheet{fill:var(--sheet);stroke:var(--sheet-line)}.accent{fill:var(--accent);stroke:var(--accent-line)}.inset{fill:var(--inset);stroke:var(--accent-line)}.detail{fill:none;stroke:var(--detail);stroke-width:1.25}.connector{fill:none;stroke:var(--detail);stroke-width:1.5}text{font-size:17px}.diagram-number text{font-size:32px;font-weight:700}
+  </style>
+<rect x="26" y="49" width="226" height="126" rx="4" fill="var(--fill)" stroke="currentColor" stroke-width="1.5"/>
+<rect x="296" y="49" width="226" height="126" rx="4" fill="var(--fill)" stroke="currentColor" stroke-width="1.5"/>
+<path fill="none" stroke="currentColor" stroke-width="1.5" d="M139 49v126 M409 49v126" stroke-dasharray="5 4"/>
+<text fill="currentColor" x="139" y="32" text-anchor="middle">外側｜封底與封面</text>
+<text fill="currentColor" x="409" y="32" text-anchor="middle">內側｜打開後的跨頁</text>
+<g text-anchor="middle" class="diagram-number">
+<text fill="currentColor" x="83" y="124">4</text>
+<text fill="currentColor" x="196" y="124">1</text>
+<text fill="currentColor" x="353" y="124">2</text>
+<text fill="currentColor" x="466" y="124">3</text>
+</g></svg>
