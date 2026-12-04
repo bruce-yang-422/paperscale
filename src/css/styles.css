@@ -347,7 +347,7 @@ footer p { max-width: none; margin: 0; color: inherit; }
   font-variant-numeric: tabular-nums;
 }
 .side-head { align-items: center; min-height: 36px; }
-.side-head h1.step-label { font-size: .9rem; }
+.side-head h2.step-label { font-size: .9rem; }
 .stage .controls {
   flex-wrap: wrap;
   gap: 8px 12px;

@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#153e75">
-  <title>DPI、紙張尺寸與相片沖印圖解知識庫｜紙尺 PaperScale</title>
-  <meta name="description" content="300 DPI 是什麼？A4 是幾 px？用圖解看懂 DPI 與像素換算、A 系列與台灣開數、手機照片沖印裁切，以及超商列印與印刷廠送件的實用指南。">
+  <title>300 DPI、紙張尺寸與超商相片沖印圖解｜紙尺 PaperScale</title>
+  <meta name="description" content="查 A4 的 300 PPI 像素、ISO B5 與 JIS B5 的尺寸差、4×6 相片裁切與超商證件照 100% 沖印。附 SVG 示意圖、計算公式與官方來源。">
   <link rel="canonical" href="https://paperscale.stack-base.com/knowledge.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="紙尺 PaperScale">
   <meta property="og:locale" content="zh_TW">
-  <meta property="og:title" content="DPI、紙張尺寸與相片沖印圖解知識庫｜紙尺 PaperScale">
+  <meta property="og:title" content="300 DPI、紙張尺寸與超商相片沖印圖解｜紙尺 PaperScale">
   <meta property="og:description" content="300 DPI 是什麼？A4 是幾 px？用圖解看懂紙張、相片與列印送件。">
   <meta property="og:url" content="https://paperscale.stack-base.com/knowledge.html">
   <meta property="og:image" content="https://paperscale.stack-base.com/src/assets/og-image.png">
@@ -20,7 +20,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="紙尺 PaperScale：A3 紙張切成 A4 到 A8 的尺寸示意">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="DPI、紙張尺寸與相片沖印圖解知識庫｜紙尺 PaperScale">
+  <meta name="twitter:title" content="300 DPI、紙張尺寸與超商相片沖印圖解｜紙尺 PaperScale">
   <meta name="twitter:description" content="300 DPI 是什麼？A4 是幾 px？用圖解看懂紙張、相片與列印送件。">
   <meta name="twitter:image" content="https://paperscale.stack-base.com/src/assets/og-image.png">
   <script type="application/ld+json">
@@ -28,10 +28,13 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebPage",
+        "@type": "CollectionPage",
         "@id": "https://paperscale.stack-base.com/knowledge.html#webpage",
         "url": "https://paperscale.stack-base.com/knowledge.html",
         "name": "DPI、紙張尺寸與相片沖印圖解知識庫",
+        "description": "以圖解、尺寸對照和公式說明 DPI／PPI、紙張規格、相片沖印與印刷完稿。",
+        "about": ["DPI 與 PPI", "ISO 216 紙張尺寸", "JIS B5", "相片沖印", "印刷完稿"],
+        "relatedLink": "https://paperscale.stack-base.com/",
         "inLanguage": "zh-Hant",
         "isPartOf": { "@id": "https://paperscale.stack-base.com/#website" },
         "image": "https://paperscale.stack-base.com/src/assets/og-image.png",
@@ -46,16 +49,10 @@
         ]
       },
       {
-        "@type": "FAQPage",
-        "@id": "https://paperscale.stack-base.com/knowledge.html#faq",
-        "inLanguage": "zh-Hant",
-        "mainEntity": [
-          { "@type": "Question", "name": "A4 和 Letter 能互換嗎？", "acceptedAnswer": { "@type": "Answer", "text": "A4 較窄、較高。列印時請選對紙張規格，並在預覽確認版面與頁邊距。" } },
-          { "@type": "Question", "name": "A4 不折疊要用什麼信封？", "acceptedAnswer": { "@type": "Answer", "text": "一般可用 C4 信封。若文件較厚，請再確認信封的內部尺寸和容量。" } },
-          { "@type": "Question", "name": "把照片設成 300 DPI 就會更清楚嗎？", "acceptedAnswer": { "@type": "Answer", "text": "只修改 DPI 標記不會增加原始細節。請用原圖的實際像素和預計印刷尺寸判斷。" } },
-          { "@type": "Question", "name": "為什麼實體尺寸模式需要校準？", "acceptedAnswer": { "@type": "Answer", "text": "解析度不足以決定螢幕上的實際長度。用信用卡長邊（85.6 mm）或 A4 短邊（210 mm）比對校準線。更換螢幕或縮放後再確認一次。" } },
-          { "@type": "Question", "name": "拿到的紙和網站數字有差，該以哪個為準？", "acceptedAnswer": { "@type": "Answer", "text": "購買或送印時，以供應商提供的成品尺寸為準。需要出血時，另外確認四邊要預留多少。" } }
-        ]
+        "@type": "WebSite",
+        "@id": "https://paperscale.stack-base.com/#website",
+        "name": "紙尺 PaperScale",
+        "url": "https://paperscale.stack-base.com/"
       }
     ]
   }
@@ -83,6 +80,7 @@
   </header>
   <main class="guide">
     <h1 data-i18n="knowledge">圖解知識庫</h1>
+    <p lang="zh-Hant">查紙張尺寸、計算印刷像素，或準備超商沖印的照片。<a href="#dpi">DPI／PPI 換算</a> · <a href="#paper-standards">紙張規格與 4×6 相片沖印</a> · <a href="#faq">列印常見問題</a></p>
     <nav class="guide-nav" id="guideNav">
       <a href="#paper-standards" lang="zh-Hant"><strong>紙張規格與印刷實務</strong><span>比對 ISO、JIS、台灣開數與相片裁切。</span></a>
     </nav>
@@ -210,7 +208,17 @@
     </section>
     <section id="faq" class="guide-topic">
       <h2 id="faqTitle">常見問題</h2>
-      <div id="faqList"></div>
+      <div id="faqList" lang="zh-Hant">
+        <details><summary>72 DPI 的圖一定不能印嗎？</summary><p>可以印。只要原圖在成品尺寸下仍有足夠的有效 PPI，72 的檔案標記本身不是問題。</p></details>
+        <details><summary>螢幕或網頁圖片一定要設成 72 DPI 嗎？</summary><p>一般網頁以像素尺寸、版面設定與裝置縮放決定顯示大小。同樣的像素內容和顯示尺寸，只改 PPI 標記通常看不出差別。</p></details>
+        <details><summary>把 800 × 600 px 放大到 3,200 × 2,400 px，就有更多真實細節嗎？</summary><p>重新取樣會新增估算的像素。它能改善外觀，但無法保證還原原圖沒有拍到的細節。</p></details>
+        <details><summary>排版時把圖片放大兩倍，300 PPI 還是 300 嗎？</summary><p>如果長和寬都放到原來的 200%，有效解析度會減半，原本 300 PPI 會變成 150 PPI。</p></details>
+        <details><summary>A4 和 Letter 能互換嗎？</summary><p>A4 較窄、較高。列印時請選對紙張規格，並在預覽確認版面與頁邊距。</p></details>
+        <details><summary>A4 不折疊要用什麼信封？</summary><p>一般可用 C4 信封。若文件較厚，請再確認信封的內部尺寸和容量。</p></details>
+        <details><summary>把照片設成 300 DPI 就會更清楚嗎？</summary><p>只修改 DPI 標記不會增加原始細節。請用原圖的實際像素和預計印刷尺寸判斷。</p></details>
+        <details><summary>為什麼實體尺寸模式需要校準？</summary><p>解析度不足以決定螢幕上的實際長度。用信用卡長邊（85.6 mm）或 A4 短邊（210 mm）比對校準線。更換螢幕或縮放後再確認一次。</p></details>
+        <details><summary>拿到的紙和網站數字有差，該以哪個為準？</summary><p>購買或送印時，以供應商提供的成品尺寸為準。需要出血時，另外確認四邊要預留多少。</p></details>
+      </div>
     </section>
   </main>
   <footer class="guide-footer"><b>PaperScale</b><p data-i18n="disclaimer"></p></footer>

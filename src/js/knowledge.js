@@ -152,6 +152,7 @@ for (const [id, value] of Object.entries({
 }
 
 $('#faqList').lang = contentLanguage;
+$('#faqList').replaceChildren();
 for (const [index, [question, answer]] of content.faq.entries()) {
   const item = document.createElement('details');
   const summary = document.createElement('summary');
